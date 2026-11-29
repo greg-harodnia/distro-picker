@@ -282,7 +282,7 @@
       "logo": "/lubuntu.webp",
       "tier": "other",
       "desktops": ["LXQt"],
-      "ease_of_use": 4.8,
+      "ease_of_use": 4.6,
       "based_on": "Ubuntu",
       "userbase_number": "~500",
       "secure_boot": true,
