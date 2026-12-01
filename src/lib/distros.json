@@ -44,6 +44,35 @@
       "swap_strategy": "swap-file"
     },
     {
+      "id": "cachyos",
+      "name": "CachyOS",
+      "website": "https://cachyos.org/",
+      "tag_ids": ["gaming-ready", "rolling"],
+      "logo": "/cachyos.svg",
+      "tier": "other",
+      "desktops": ["KDE Plasma", "GNOME", "COSMIC", "Xfce", "Niri", "Hyprland"],
+      "hasMoreDesktops": true,
+      "ease_of_use": 3.8,
+      "based_on": "Arch Linux",
+      "userbase_number": "~300-600",
+      "secure_boot": false,
+      "swap_strategy": "zram"
+    },
+    {
+      "id": "endeavouros",
+      "name": "EndeavourOS",
+      "website": "https://endeavouros.com/",
+      "tag_ids": ["rolling"],
+      "logo": "/endeavouros.webp",
+      "tier": "other",
+      "desktops": ["KDE Plasma", "GNOME", "Xfce", "Cinnamon", "MATE", "LXQt", "LXDE", "Budgie", "i3"],
+      "ease_of_use": 3.0,
+      "based_on":"Arch Linux",
+      "userbase_number": "~100-300",
+      "secure_boot": false,
+      "swap_strategy": "none"
+    },
+    {
       "id": "tuxedo",
       "name": "TUXEDO OS",
       "website": "https://www.tuxedocomputers.com/en/TUXEDO-OS_1.tuxedo",
@@ -86,6 +115,34 @@
       "swap_strategy": "zram-and-swap-partition"
     },
     {
+      "id": "pikaos",
+      "name": "PikaOS",
+      "website": "https://pika-os.com/",
+      "tag_ids": ["gaming-ready", "rolling"],
+      "logo": "/pikaos.svg",
+      "tier": "less-popular",
+      "desktops": ["GNOME", "KDE Plasma", "COSMIC", "Niri", "Hyprland"],
+      "ease_of_use": 4.7,
+      "based_on": "Debian Unstable",
+      "userbase_number": "~10",
+      "secure_boot": false,
+      "swap_strategy": "zram"
+    },
+    {
+      "id": "nobara",
+      "name": "Nobara",
+      "website": "https://nobaraproject.org/",
+      "tag_ids": ["gaming-ready", "rolling"],
+      "logo": "/nobara.webp",
+      "tier": "less-popular",
+      "desktops": ["KDE Plasma", "GNOME"],
+      "ease_of_use": 4.7,
+      "based_on": "Fedora",
+      "userbase_number": "~25",
+      "secure_boot": false,
+      "swap_strategy": "zram"
+    },
+    {
       "id": "ultramarine",
       "name": "Ultramarine",
       "website": "https://ultramarine-linux.org/",
@@ -111,35 +168,8 @@
       "based_on": "Fedora Atomic",
       "userbase_number": "~3",
       "secure_boot": true,
-      "swap_strategy": "zram"
-    },
-    {
-      "id": "nobara",
-      "name": "Nobara",
-      "website": "https://nobaraproject.org/",
-      "tag_ids": ["gaming-ready", "rolling"],
-      "logo": "/nobara.webp",
-      "tier": "less-popular",
-      "desktops": ["KDE Plasma", "GNOME"],
-      "ease_of_use": 4.7,
-      "based_on": "Fedora",
-      "userbase_number": "~25",
-      "secure_boot": false,
-      "swap_strategy": "zram"
-    },
-    {
-      "id": "pikaos",
-      "name": "PikaOS",
-      "website": "https://pika-os.com/",
-      "tag_ids": ["gaming-ready", "rolling"],
-      "logo": "/pikaos.svg",
-      "tier": "less-popular",
-      "desktops": ["GNOME", "KDE Plasma", "COSMIC", "Niri", "Hyprland"],
-      "ease_of_use": 4.7,
-      "based_on": "Debian Unstable",
-      "userbase_number": "~10",
-      "secure_boot": false,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "disabled": true
     },
     {
       "id": "rakuos",
@@ -181,7 +211,8 @@
       "ease_of_use": 4.5,
       "based_on": "openSUSE MicroOS + openSUSE Tumbleweed",
       "secure_boot": true,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "disabled": true
     },
     {
       "id": "openSUSE",
@@ -199,20 +230,6 @@
       "swap_strategy": "swap-partition"
     },
     {
-      "id": "endeavouros",
-      "name": "EndeavourOS",
-      "website": "https://endeavouros.com/",
-      "tag_ids": ["rolling"],
-      "logo": "/endeavouros.webp",
-      "tier": "other",
-      "desktops": ["KDE Plasma", "GNOME", "Xfce", "Cinnamon", "MATE", "LXQt", "LXDE", "Budgie", "i3"],
-      "ease_of_use": 3.0,
-      "based_on":"Arch Linux",
-      "userbase_number": "~100-300",
-      "secure_boot": false,
-      "swap_strategy": "none"
-    },
-    {
       "id": "omarchy",
       "name": "Omarchy",
       "website": "https://omarchy.org/",
@@ -222,22 +239,7 @@
       "desktops": ["Hyprland"],
       "ease_of_use": 3.0,
       "based_on": "Arch Linux",
-      "userbase_number": "~60-200",
-      "secure_boot": false,
-      "swap_strategy": "zram"
-    },
-    {
-      "id": "cachyos",
-      "name": "CachyOS",
-      "website": "https://cachyos.org/",
-      "tag_ids": ["gaming-ready", "rolling"],
-      "logo": "/cachyos.svg",
-      "tier": "other",
-      "desktops": ["KDE Plasma", "GNOME", "COSMIC", "Xfce", "Niri", "Hyprland"],
-      "hasMoreDesktops": true,
-      "ease_of_use": 3.8,
-      "based_on": "Arch Linux",
-      "userbase_number": "~300-600",
+      "userbase_number": "~80-250",
       "secure_boot": false,
       "swap_strategy": "zram"
     },
