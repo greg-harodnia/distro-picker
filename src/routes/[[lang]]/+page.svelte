@@ -127,10 +127,11 @@
 
 	}
 
-	// Likes are cosmetic, and fetching them pulls the ~170 KB Supabase client
-	// onto the main thread (Google reports it as unused JS on first load).
-	// Scheduling it after hydration/first idle keeps it off the critical path;
-	// retry re-runs it so a failed first attempt still resolves.
+	// Likes are cosmetic and arrive after the distro list, so they must not
+	// compete with the initial render. Scheduling the fetch at first idle keeps
+	// it off the critical path; retry re-runs it so a failed first attempt still
+	// resolves. (The request goes through `/api/likes`, so no Supabase client is
+	// loaded in the browser.)
 	async function loadLikes() {
 		try {
 			const likesData = await fetchLikes();

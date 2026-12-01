@@ -39,24 +39,32 @@
 	onMount(async () => {
 		userLiked = readLikedState();
 
-		const stats = await fetchBlogStats(post.slug);
-		views = stats?.views ?? 0;
-		likes = stats?.likes ?? 0;
+		async function readStats() {
+			const stats = await fetchBlogStats(post.slug);
+			views = stats?.views ?? 0;
+			likes = stats?.likes ?? 0;
+		}
 
-		// Count one view per browser session. If the stats DB is unreachable
-		// (e.g. the `blog_posts` table is missing), at least count this
-		// visitor locally so the counter never shows 0 after their visit.
+		// Count one view per browser session. The count POST answers with the
+		// fresh stats, so a first visit needs a single round-trip instead of a
+		// read followed by a write; a revisit only reads.
 		try {
-			if (sessionStorage.getItem(`blog_view_${post.slug}`)) return;
+			if (sessionStorage.getItem(`blog_view_${post.slug}`)) {
+				await readStats();
+				return;
+			}
+
 			const next = await addBlogView(post.slug);
 			if (next) {
 				views = next.views;
 				likes = next.likes;
 			} else {
-				views += 1;
+				await readStats();
 			}
 			sessionStorage.setItem(`blog_view_${post.slug}`, '1');
 		} catch {
+			// Storage is blocked or the stats DB is unreachable: still count this
+			// visitor locally so the counter never shows 0 after their visit.
 			views += 1;
 		}
 	});
