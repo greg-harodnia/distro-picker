@@ -1,10 +1,17 @@
 import type { Distro } from '$lib/types';
 import { distros as allDistros } from '$lib/distros';
+import likeSnapshot from '$lib/distro-likes.json';
 import {
 	filterDistros,
 	groupByTier,
 	toggleTagSelection,
 } from '$lib/stores/core/filters';
+
+/**
+ * Counts baked at build time by `scripts/gen-likes.ts`. The JSON import infers
+ * literal keys, so widen it to a plain lookup before indexing by distro id.
+ */
+const bakedLikes: Record<string, number> = likeSnapshot;
 
 /**
  * Shared picker state — filter selection, the distro list, the open detail
@@ -22,10 +29,11 @@ class Catalog {
 	/**
 	 * The canonical distro list with the per-user like state layered on.
 	 * Seeded at definition (rather than mutated from a route's render) so
-	 * SSR renders the full grid from the first value.
+	 * SSR renders the full grid from the first value, counts included —
+	 * `bakedLikes` comes from the build-time snapshot.
 	 */
 	distros = $state.raw<Distro[]>(
-		allDistros.map((d) => ({ ...d, likes: 0, userLiked: false }))
+		allDistros.map((d) => ({ ...d, likes: bakedLikes[d.id] ?? 0, userLiked: false }))
 	);
 
 	/** Active filter tags. Replace via `toggleTag` / `clearTags`, don't mutate. */

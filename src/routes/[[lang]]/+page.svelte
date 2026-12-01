@@ -110,10 +110,16 @@
 			} else {
 				const loadedDistros = distrosResult.data || [];
 				const userLikes = getLikedDistros();
+				// The counts already on screen are the newest we have: the baked
+				// snapshot on a first render, a previous reconcile after that.
+				// Resetting them here would flash every card back to 0.
+				const currentLikes = new Map(
+					catalog.distros.map((distro) => [distro.id, distro.likes])
+				);
 
 				const distrosWithLikes = loadedDistros.map(distro => ({
 					...distro,
-					likes: 0,
+					likes: currentLikes.get(distro.id) ?? 0,
 					userLiked: userLikes.includes(distro.id)
 				}));
 
@@ -127,11 +133,11 @@
 
 	}
 
-	// Likes are cosmetic and arrive after the distro list, so they must not
-	// compete with the initial render. Scheduling the fetch at first idle keeps
-	// it off the critical path; retry re-runs it so a failed first attempt still
-	// resolves. (The request goes through `/api/likes`, so no Supabase client is
-	// loaded in the browser.)
+	// The grid already renders with the counts baked at build time, so this only
+	// reconciles likes added since the deploy. It runs at first idle so it never
+	// competes with the initial render, and retry re-runs it so a failed first
+	// attempt still resolves. (The request goes through `/api/likes`, so no
+	// Supabase client is loaded in the browser.)
 	async function loadLikes() {
 		try {
 			const likesData = await fetchLikes();
