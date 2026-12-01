@@ -65,7 +65,6 @@
   --tag-fedora: #1d4ed8;
   --tag-arch: #0b7285;
   --tag-independent: #6d28d9;
-  --tag-based-on-other: #4b5563;
 
   /* ---- Shadows (flat; kept subtle for depth cues) ---- */
   --shadow-sm: 0 1px 2px rgba(16, 16, 20, 0.04);
@@ -216,7 +215,6 @@
   --tag-fedora: #60a5fa;
   --tag-arch: #38bdf8;
   --tag-independent: #a78bfa;
-  --tag-based-on-other: #9ca3af;
 
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
   --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.4);

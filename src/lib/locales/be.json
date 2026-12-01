@@ -136,10 +136,6 @@
                 "independent": {
                     "name": "Незалежная",
                     "description": "Не закладзеная на іншай дыстрыбуцыі"
-                },
-                "based-on-other": {
-                    "name": "Іншае",
-                    "description": "Закладзеная на нечым іншым, напрыклад openSUSE"
                 }
             }
         }

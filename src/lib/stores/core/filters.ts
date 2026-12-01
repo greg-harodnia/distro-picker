@@ -59,7 +59,7 @@ function matchesDesktop(desktops: string[] | undefined, tagId: string): boolean 
 
 // "Based on" filter tag id -> the root family its `based_on` value starts with
 // (e.g. "Debian Testing", "Fedora Atomic" belong to their root family).
-// `independent` / `based-on-other` are handled separately below.
+// `independent` is handled separately below.
 const BASED_ON_MATCHES: Record<string, string> = {
 	ubuntu: 'Ubuntu',
 	debian: 'Debian',
@@ -71,12 +71,6 @@ const BASED_ON_MATCHES: Record<string, string> = {
 function matchesBasedOn(basedOn: string | undefined, tagId: string): boolean {
 	if (!basedOn) return false;
 	if (tagId === 'independent') return basedOn === 'independent';
-	if (tagId === 'based-on-other') {
-		return (
-			basedOn !== 'independent' &&
-			!Object.values(BASED_ON_MATCHES).some(family => basedOn.startsWith(family))
-		);
-	}
 	const family = BASED_ON_MATCHES[tagId];
 	return family !== undefined && basedOn.startsWith(family);
 }

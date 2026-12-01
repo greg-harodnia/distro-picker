@@ -136,10 +136,6 @@
                 "independent": {
                     "name": "Independent",
                     "description": "Not based on another distribution"
-                },
-                "based-on-other": {
-                    "name": "Other",
-                    "description": "Based on something else, e.g. openSUSE"
                 }
             }
         }
