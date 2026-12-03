@@ -4,10 +4,17 @@
       "id": "mint",
       "name": "Linux Mint",
       "website": "https://linuxmint.com/",
-      "tag_ids": ["point-release", "lightweight"],
+      "tag_ids": [
+        "point-release",
+        "lightweight"
+      ],
       "logo": "/mint.webp",
       "tier": "best",
-      "desktops": ["Cinnamon", "MATE", "Xfce"],
+      "desktops": [
+        "Cinnamon",
+        "MATE",
+        "Xfce"
+      ],
       "ease_of_use": 5.0,
       "based_on": "Ubuntu",
       "userbase_number": "~2-5",
@@ -18,10 +25,22 @@
       "id": "fedora",
       "name": "Fedora",
       "website": "https://fedoraproject.org/kde/",
-      "tag_ids": ["point-release"],
+      "tag_ids": [
+        "point-release"
+      ],
       "logo": "/fedora.webp",
       "tier": "best",
-      "desktops": ["GNOME", "KDE Plasma", "Xfce", "Cinnamon", "COSMIC", "MATE", "LXQt", "LXDE", "Budgie"],
+      "desktops": [
+        "GNOME",
+        "KDE Plasma",
+        "Xfce",
+        "Cinnamon",
+        "COSMIC",
+        "MATE",
+        "LXQt",
+        "LXDE",
+        "Budgie"
+      ],
       "hasMoreDesktops": true,
       "ease_of_use": 4.2,
       "based_on": "independent",
@@ -33,10 +52,14 @@
       "id": "kubuntu",
       "name": "Kubuntu",
       "website": "https://kubuntu.org/",
-      "tag_ids": ["point-release"],
+      "tag_ids": [
+        "point-release"
+      ],
       "logo": "/kubuntu.webp",
       "tier": "best",
-      "desktops": ["KDE Plasma"],
+      "desktops": [
+        "KDE Plasma"
+      ],
       "ease_of_use": 4.8,
       "based_on": "Ubuntu",
       "userbase_number": "~0.5-1",
@@ -47,10 +70,20 @@
       "id": "cachyos",
       "name": "CachyOS",
       "website": "https://cachyos.org/",
-      "tag_ids": ["gaming-ready", "rolling"],
+      "tag_ids": [
+        "gaming-ready",
+        "rolling"
+      ],
       "logo": "/cachyos.svg",
       "tier": "other",
-      "desktops": ["KDE Plasma", "GNOME", "COSMIC", "Xfce", "Niri", "Hyprland"],
+      "desktops": [
+        "KDE Plasma",
+        "GNOME",
+        "COSMIC",
+        "Xfce",
+        "Niri",
+        "Hyprland"
+      ],
       "hasMoreDesktops": true,
       "ease_of_use": 3.8,
       "based_on": "Arch Linux",
@@ -62,12 +95,24 @@
       "id": "endeavouros",
       "name": "EndeavourOS",
       "website": "https://endeavouros.com/",
-      "tag_ids": ["rolling"],
+      "tag_ids": [
+        "rolling"
+      ],
       "logo": "/endeavouros.webp",
       "tier": "other",
-      "desktops": ["KDE Plasma", "GNOME", "Xfce", "Cinnamon", "MATE", "LXQt", "LXDE", "Budgie", "i3"],
+      "desktops": [
+        "KDE Plasma",
+        "GNOME",
+        "Xfce",
+        "Cinnamon",
+        "MATE",
+        "LXQt",
+        "LXDE",
+        "Budgie",
+        "i3"
+      ],
       "ease_of_use": 3.0,
-      "based_on":"Arch Linux",
+      "based_on": "Arch Linux",
       "userbase_number": "~100-300",
       "secure_boot": false,
       "swap_strategy": "none"
@@ -76,10 +121,14 @@
       "id": "tuxedo",
       "name": "TUXEDO OS",
       "website": "https://www.tuxedocomputers.com/en/TUXEDO-OS_1.tuxedo",
-      "tag_ids": ["rolling"],
+      "tag_ids": [
+        "rolling"
+      ],
       "logo": "/tuxedo.svg",
-      "tier": "other",
-      "desktops": ["KDE Plasma"],
+      "tier": "less-popular",
+      "desktops": [
+        "KDE Plasma"
+      ],
       "ease_of_use": 5.0,
       "based_on": "Debian Testing",
       "userbase_number": "~100",
@@ -90,10 +139,14 @@
       "id": "zorin",
       "name": "Zorin OS",
       "website": "https://zorinos.com/",
-      "tag_ids": ["point-release"],
+      "tag_ids": [
+        "point-release"
+      ],
       "logo": "/zorin.webp",
       "tier": "best",
-      "desktops": ["GNOME"],
+      "desktops": [
+        "GNOME"
+      ],
       "ease_of_use": 5.0,
       "based_on": "Ubuntu",
       "userbase_number": "~0.5-1",
@@ -104,10 +157,14 @@
       "id": "popos",
       "name": "Pop!_OS",
       "website": "https://pop.system76.com/",
-      "tag_ids": ["point-release"],
+      "tag_ids": [
+        "point-release"
+      ],
       "logo": "/popos.webp",
       "tier": "best",
-      "desktops": ["COSMIC"],
+      "desktops": [
+        "COSMIC"
+      ],
       "ease_of_use": 5.0,
       "based_on": "Ubuntu",
       "userbase_number": "~300-500",
@@ -115,41 +172,21 @@
       "swap_strategy": "zram-and-swap-partition"
     },
     {
-      "id": "pikaos",
-      "name": "PikaOS",
-      "website": "https://pika-os.com/",
-      "tag_ids": ["gaming-ready", "rolling"],
-      "logo": "/pikaos.svg",
-      "tier": "less-popular",
-      "desktops": ["GNOME", "KDE Plasma", "COSMIC", "Niri", "Hyprland"],
-      "ease_of_use": 4.7,
-      "based_on": "Debian Unstable",
-      "userbase_number": "~10",
-      "secure_boot": false,
-      "swap_strategy": "zram"
-    },
-    {
-      "id": "nobara",
-      "name": "Nobara",
-      "website": "https://nobaraproject.org/",
-      "tag_ids": ["gaming-ready", "rolling"],
-      "logo": "/nobara.webp",
-      "tier": "less-popular",
-      "desktops": ["KDE Plasma", "GNOME"],
-      "ease_of_use": 4.7,
-      "based_on": "Fedora",
-      "userbase_number": "~25",
-      "secure_boot": false,
-      "swap_strategy": "zram"
-    },
-    {
       "id": "ultramarine",
       "name": "Ultramarine",
       "website": "https://ultramarine-linux.org/",
-      "tag_ids": ["point-release", "rolling"],
+      "tag_ids": [
+        "point-release",
+        "rolling"
+      ],
       "logo": "/ultramarine.webp",
       "tier": "less-popular",
-      "desktops": ["KDE Plasma", "GNOME", "Xfce", "Budgie"],
+      "desktops": [
+        "KDE Plasma",
+        "GNOME",
+        "Xfce",
+        "Budgie"
+      ],
       "ease_of_use": 4.6,
       "based_on": "Fedora",
       "userbase_number": "~10",
@@ -157,28 +194,60 @@
       "swap_strategy": "zram"
     },
     {
+      "id": "omarchy",
+      "name": "Omarchy",
+      "website": "https://omarchy.org/",
+      "tag_ids": [
+        "rolling"
+      ],
+      "logo": "/omarchy.webp",
+      "tier": "less-popular",
+      "desktops": [
+        "Hyprland"
+      ],
+      "ease_of_use": 3.0,
+      "based_on": "Arch Linux",
+      "userbase_number": "~80-250",
+      "secure_boot": false,
+      "swap_strategy": "zram"
+    },
+    {
       "id": "aurora",
       "name": "Aurora",
       "website": "https://getaurora.dev/",
-      "tag_ids": ["immutable", "point-release", "rolling"],
+      "tag_ids": [
+        "immutable",
+        "point-release",
+        "rolling"
+      ],
       "logo": "/aurora.svg",
       "tier": "less-popular",
-      "desktops": ["KDE Plasma"],
+      "desktops": [
+        "KDE Plasma"
+      ],
       "ease_of_use": 5.0,
       "based_on": "Fedora Atomic",
       "userbase_number": "~3",
       "secure_boot": true,
-      "swap_strategy": "zram",
-      "disabled": true
+      "swap_strategy": "zram"
     },
     {
       "id": "rakuos",
       "name": "RakuOS",
       "website": "https://rakuos.org/",
-      "tag_ids": ["immutable", "point-release", "rolling"],
+      "tag_ids": [
+        "immutable",
+        "point-release",
+        "rolling"
+      ],
       "logo": "/rakuos.svg",
       "tier": "less-popular",
-      "desktops": ["KDE Plasma", "GNOME", "COSMIC", "Niri"],
+      "desktops": [
+        "KDE Plasma",
+        "GNOME",
+        "COSMIC",
+        "Niri"
+      ],
       "ease_of_use": 4.5,
       "based_on": "Fedora Atomic",
       "userbase_number": "~1",
@@ -189,11 +258,17 @@
       "id": "kde-linux",
       "name": "KDE Linux",
       "website": "https://kde.org/linux/",
-      "tag_ids": ["immutable", "point-release", "rolling"],
+      "tag_ids": [
+        "immutable",
+        "point-release",
+        "rolling"
+      ],
       "logo": "/kde.webp",
       "tier": "less-popular",
       "in_development": true,
-      "desktops": ["KDE Plasma"],
+      "desktops": [
+        "KDE Plasma"
+      ],
       "ease_of_use": 5.0,
       "based_on": "independent",
       "secure_boot": true,
@@ -203,25 +278,36 @@
       "id": "kalpa",
       "name": "Kalpa",
       "website": "https://kalpadesktop.org/",
-      "tag_ids": ["immutable", "rolling"],
+      "tag_ids": [
+        "immutable",
+        "rolling"
+      ],
       "logo": "/kalpa.svg",
       "tier": "less-popular",
       "in_development": true,
-      "desktops": ["KDE Plasma"],
+      "desktops": [
+        "KDE Plasma"
+      ],
       "ease_of_use": 4.5,
       "based_on": "openSUSE MicroOS + openSUSE Tumbleweed",
       "secure_boot": true,
-      "swap_strategy": "zram",
-      "disabled": true
+      "swap_strategy": "zram"
     },
     {
       "id": "openSUSE",
       "name": "openSUSE",
       "website": "https://www.opensuse.org/",
-      "tag_ids": ["point-release", "rolling"],
+      "tag_ids": [
+        "point-release",
+        "rolling"
+      ],
       "logo": "/opensuse.svg",
       "tier": "best",
-      "desktops": ["KDE Plasma", "GNOME", "Xfce"],
+      "desktops": [
+        "KDE Plasma",
+        "GNOME",
+        "Xfce"
+      ],
       "hasMoreDesktops": true,
       "ease_of_use": 4,
       "based_on": "independent",
@@ -230,27 +316,19 @@
       "swap_strategy": "swap-partition"
     },
     {
-      "id": "omarchy",
-      "name": "Omarchy",
-      "website": "https://omarchy.org/",
-      "tag_ids": ["rolling"],
-      "logo": "/omarchy.webp",
-      "tier": "other",
-      "desktops": ["Hyprland"],
-      "ease_of_use": 3.0,
-      "based_on": "Arch Linux",
-      "userbase_number": "~80-250",
-      "secure_boot": false,
-      "swap_strategy": "zram"
-    },
-    {
       "id": "steamos",
       "name": "SteamOS",
       "website": "https://store.steampowered.com/steamos",
-      "tag_ids": ["gaming-ready", "immutable", "point-release"],
+      "tag_ids": [
+        "gaming-ready",
+        "immutable",
+        "point-release"
+      ],
       "logo": "/steamos.webp",
       "tier": "other",
-      "desktops": ["KDE Plasma"],
+      "desktops": [
+        "KDE Plasma"
+      ],
       "ease_of_use": 4.8,
       "based_on": "independent",
       "userbase_number": "~5",
@@ -258,13 +336,64 @@
       "swap_strategy": "zram-and-swap-file"
     },
     {
+      "id": "nobara",
+      "name": "Nobara",
+      "website": "https://nobaraproject.org/",
+      "tag_ids": [
+        "gaming-ready",
+        "rolling"
+      ],
+      "logo": "/nobara.webp",
+      "tier": "other",
+      "desktops": [
+        "KDE Plasma",
+        "GNOME"
+      ],
+      "ease_of_use": 4.7,
+      "based_on": "Fedora",
+      "userbase_number": "~25",
+      "secure_boot": false,
+      "swap_strategy": "zram"
+    },
+    {
+      "id": "pikaos",
+      "name": "PikaOS",
+      "website": "https://pika-os.com/",
+      "tag_ids": [
+        "gaming-ready",
+        "rolling"
+      ],
+      "logo": "/pikaos.svg",
+      "tier": "other",
+      "desktops": [
+        "GNOME",
+        "KDE Plasma",
+        "COSMIC",
+        "Niri",
+        "Hyprland"
+      ],
+      "ease_of_use": 4.7,
+      "based_on": "Debian Unstable",
+      "userbase_number": "~10",
+      "secure_boot": false,
+      "swap_strategy": "zram"
+    },
+    {
       "id": "bazzite",
       "name": "Bazzite",
       "website": "https://bazzite.gg/",
-      "tag_ids": ["gaming-ready", "immutable", "point-release", "rolling"],
+      "tag_ids": [
+        "gaming-ready",
+        "immutable",
+        "point-release",
+        "rolling"
+      ],
       "logo": "/bazzite.svg",
       "tier": "best",
-      "desktops": ["KDE Plasma", "GNOME"],
+      "desktops": [
+        "KDE Plasma",
+        "GNOME"
+      ],
       "ease_of_use": 5.0,
       "based_on": "Fedora Atomic",
       "userbase_number": "~100",
@@ -275,10 +404,15 @@
       "id": "lubuntu",
       "name": "Lubuntu",
       "website": "https://lubuntu.me/",
-      "tag_ids": ["lightweight", "point-release"],
+      "tag_ids": [
+        "lightweight",
+        "point-release"
+      ],
       "logo": "/lubuntu.webp",
       "tier": "other",
-      "desktops": ["LXQt"],
+      "desktops": [
+        "LXQt"
+      ],
       "ease_of_use": 4.6,
       "based_on": "Ubuntu",
       "userbase_number": "~500",
@@ -289,10 +423,17 @@
       "id": "antiX",
       "name": "antiX",
       "website": "https://antixlinux.com/",
-      "tag_ids": ["lightweight", "point-release"],
+      "tag_ids": [
+        "lightweight",
+        "point-release"
+      ],
       "logo": "/antiX.webp",
       "tier": "other",
-      "desktops": ["Fluxbox", "IceWM", "JWM"],
+      "desktops": [
+        "Fluxbox",
+        "IceWM",
+        "JWM"
+      ],
       "ease_of_use": 3.8,
       "based_on": "Debian",
       "userbase_number": "~100",

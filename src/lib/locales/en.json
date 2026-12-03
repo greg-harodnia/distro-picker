@@ -9,14 +9,14 @@
             "clearAll": "Reset filters"
         },
         "tiers": {
-        "best": {
+            "best": {
                 "name": "Best overall"
             },
             "other": {
                 "name": "More niche options"
             },
             "less-popular": {
-                "name": "Lesser-known but still good"
+                "name": "Other"
             }
         },
         "error": "Something went wrong",

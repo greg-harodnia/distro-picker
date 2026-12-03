@@ -56,19 +56,17 @@
 	let contactModalOpen = $state(false);
 	let openGroup = $state<string | null>(null);
 
-	// Tier sections: by default the first two ("Best", "Other good options") are
-	// expanded, and the third is collapsed on a fresh visit. `expandedTiers` is
-	// `null` until the visitor toggles a section; filters never change the
-	// collapsed state — a collapsed section stays collapsed while filtering (its
-	// count still updates, and it can be opened manually any time).
+	// Tier sections start expanded. `expandedTiers` is `null` until the visitor
+	// toggles a section; filters never change the collapsed state — a collapsed
+	// section stays collapsed while filtering (its count still updates, and it
+	// can be opened manually any time).
 	let expandedTiers = $state<Set<string> | null>(null);
 
-	// How many leading tiers count as "the first screen". On a laptop the two
-	// open tiers are what fits above the fold (7 cards per row at ≥1280 px), so
-	// their logos load at parse time; a phone only gets the first rows of tier 1,
-	// and the collapsed third tier isn't fetched at all until it's opened. The
-	// prerendered HTML can't know the viewport, so this is a fixed guess rather
-	// than a measurement — hence the low fetch priority those logos get.
+	// How many leading tiers count as "the first screen". Both tier sections are
+	// open above the fold (7 cards per row at ≥1280 px), so their logos load at
+	// parse time; a phone only gets the first rows of tier 1. The prerendered
+	// HTML can't know the viewport, so this is a fixed guess rather than a
+	// measurement — hence the low fetch priority those logos get.
 	const FIRST_SCREEN_TIERS = 2;
 
 	function defaultExpandedTiers(): Set<string> {
