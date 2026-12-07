@@ -200,7 +200,7 @@
             "userbasePostfix": " million"
         },
         "bazzite": {
-            "description": "A universal gaming Linux distro, perfect for both PCs and handhelds (has a special edition for them). It is an immutable (using OSTree) and is a good alternative to SteamOS, but it has better desktop mode support. It may take up about 4–5 GB of RAM on idle, so 16GB is recommended for Bazzite. Take a survey on the official website to see if your hardware supports Linux gaming.",
+            "description": "A universal gaming Linux distro, perfect for both PCs and handhelds (it has a special edition for them). It is immutable (using OSTree) and serves as a good alternative to SteamOS, offering better desktop mode support. Bazzite recommends at least 16GB of RAM. Take a survey on the official website to find out if your hardware supports Linux gaming.",
             "userbasePostfix": "k"
         },
         "nobara": {
