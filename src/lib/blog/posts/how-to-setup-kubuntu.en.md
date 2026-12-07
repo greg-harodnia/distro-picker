@@ -1,7 +1,7 @@
 ---
 title: How to Set Up Kubuntu After a Fresh Install
 date: 2026-12-03
-description: What to do after installing Kubuntu — updates, Flatpak, NVIDIA drivers, HDR, a stock KDE theme, zswap and keyboard layouts.
+description: What to do after installing Kubuntu — updates, Flatpak, NVIDIA drivers, HDR, KDE theming and panels, zswap and keyboard layouts.
 ---
 
 A fresh Kubuntu install is usable right away, but a handful of settings are worth changing before you start living with it. Here they are, roughly in the order you will need them.
@@ -73,6 +73,13 @@ On a laptop, open **System Settings → Mouse & Touchpad** (older versions: **In
 When the monitor advertises HDR support, **System Settings → Display & Monitor → High Dynamic Range** offers an **Enable HDR** checkbox for that screen. Tick it and apply. The checkbox simply is not there for displays that do not report HDR support, so there is nothing to do on a regular SDR monitor.
 
 SDR windows tend to look dim once HDR is on: turn up **Brightness** on the same page (or with the brightness keys). With HDR enabled that slider only affects non-HDR content, so the HDR material keeps its full peak brightness. Games are a separate matter — they need gamescope and `DXVK_HDR=1`, because applications running through Xwayland are limited to sRGB.
+
+## Enable panel translucency and disable floating (optional)
+
+Both switches sit in the panel configuration: right-click the panel and choose **Show Panel Configuration**.
+
+- **Opacity** — **Translucent** keeps the panel see-through at all times; **Adaptive** turns it opaque whenever a window touches it, which stays readable on busy screens.
+- **Floating** — Plasma 6 floats the panel by default, leaving a gap all around it. Set **Floating** to **Disabled** if you want the bar flush with the screen edge; the height slider next to it sets how thick it is.
 
 ## Add keyboard layouts and change the switch shortcut
 
