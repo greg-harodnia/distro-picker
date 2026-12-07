@@ -229,7 +229,8 @@
       "based_on": "Fedora Atomic",
       "userbase_number": "~3",
       "secure_boot": true,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "disabled": true
     },
     {
       "id": "rakuos",
@@ -291,7 +292,8 @@
       "ease_of_use": 4.5,
       "based_on": "openSUSE MicroOS + openSUSE Tumbleweed",
       "secure_boot": true,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "disabled": true
     },
     {
       "id": "openSUSE",
