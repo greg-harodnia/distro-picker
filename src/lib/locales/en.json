@@ -263,7 +263,23 @@
                 "answers": [
                     {
                         "text": "Just a regular user",
-                        "result": "Well-proven by time distro: Linux Mint. Kubuntu if you prefer a customizable and functional desktop. Fedora if you prefer more frequent updates. Zorin OS if you prioritize visual aesthetics and simplicity."
+                        "question": {
+                            "text": "What matters most to you?",
+                            "answers": [
+                                {
+                                    "text": "I want a nice looking distro with the easiset transition from Windows as possible.",
+                                    "result": "Zorin OS. It is simple and visually appealing."
+                                },
+                                {
+                                    "text": "I want to use a typical Linux distro, but a user-friendly one.",
+                                    "result": "Linux Mint or Kubuntu. Both are well-proven by time and easy for a regular user. Pick Mint for a polished desktop, or Kubuntu for a customizable and functional one."
+                                },
+                                {
+                                    "text": "I want faster updates, and I'm ready for a slight learning curve.",
+                                    "result": "Fedora. It ships newer software than Mint or Kubuntu while staying stable, so it is a great middle ground."
+                                }
+                            ]
+                        }
                     },
                     {
                         "text": "I want it to be preconfigured for gaming",

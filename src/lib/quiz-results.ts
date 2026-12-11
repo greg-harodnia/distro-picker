@@ -12,8 +12,12 @@
  * `npm run check:quiz` to verify that the locale trees still match this map.
  */
 export const QUIZ_RESULTS = {
-	/** Just a regular user */
-	'0': ['mint', 'kubuntu', 'fedora', 'zorin'],
+	/** Just a regular user → easiest, Windows-refugee-friendly experience */
+	'0.0': ['zorin'],
+	/** Just a regular user → standard user-friendly distro */
+	'0.1': ['mint', 'kubuntu'],
+	/** Just a regular user → faster updates, small challenge */
+	'0.2': ['fedora'],
 	/** Preconfigured for gaming → don't care about editing system files */
 	'1.0': ['bazzite', 'steamos'],
 	/** Preconfigured for gaming → yes, want to edit system files */
