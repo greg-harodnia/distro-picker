@@ -34,6 +34,13 @@ I find the stock Kubuntu theme slightly broken (the bottom panel is too tall, fo
 
 After that, the application launcher shows the stock KDE icon. To put the Kubuntu logo back, right-click the launcher, choose **Configure Application Launcher**, click the icon button, then **Choose**, and pick the Kubuntu icon from the **Other** category.
 
+## Enable panel translucency and disable floating (optional)
+
+Both switches sit in the panel configuration: right-click the panel and choose **Show Panel Configuration**.
+
+- **Opacity** — **Translucent** keeps the panel see-through at all times; **Adaptive** turns it opaque whenever a window touches it, which stays readable on busy screens.
+- **Floating** — Plasma 6 floats the panel by default, leaving a gap all around it. Set **Floating** to **Disabled** if you want the bar flush with the screen edge; the height slider next to it sets how thick it is.
+
 ## Enable zswap
 
 zswap compresses pages on their way to the swap file, so a system under memory pressure writes to disk less often and stays responsive. Ubuntu's kernel includes zswap but does not enable it by default.
@@ -73,13 +80,6 @@ On a laptop, open **System Settings → Mouse & Touchpad** (older versions: **In
 When the monitor advertises HDR support, **System Settings → Display & Monitor → High Dynamic Range** offers an **Enable HDR** checkbox for that screen. Tick it and apply. The checkbox simply is not there for displays that do not report HDR support, so there is nothing to do on a regular SDR monitor.
 
 SDR windows tend to look dim once HDR is on: turn up **Brightness** on the same page (or with the brightness keys). With HDR enabled that slider only affects non-HDR content, so the HDR material keeps its full peak brightness. Games are a separate matter — they need gamescope and `DXVK_HDR=1`, because applications running through Xwayland are limited to sRGB.
-
-## Enable panel translucency and disable floating (optional)
-
-Both switches sit in the panel configuration: right-click the panel and choose **Show Panel Configuration**.
-
-- **Opacity** — **Translucent** keeps the panel see-through at all times; **Adaptive** turns it opaque whenever a window touches it, which stays readable on busy screens.
-- **Floating** — Plasma 6 floats the panel by default, leaving a gap all around it. Set **Floating** to **Disabled** if you want the bar flush with the screen edge; the height slider next to it sets how thick it is.
 
 ## Add keyboard layouts and change the switch shortcut
 
