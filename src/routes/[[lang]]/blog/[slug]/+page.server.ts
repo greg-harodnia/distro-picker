@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { getPost, toDetail, BLOG_INDEX_DESCRIPTION } from '$lib/blog/content';
 import { renderMarkdown } from '$lib/blog/markdown';
-import { loadTranslation } from '$lib/i18n/translations';
+import { loadTranslation, getTranslation } from '$lib/i18n/translations';
 import { getSiteTitle } from '$lib/i18n/locale';
 
 // Blog pages are intentionally dynamic: the markdown is fetched and rendered
@@ -28,7 +28,10 @@ export async function load({ params }) {
 		(heading, text) =>
 			text.trim().toLowerCase() === file.meta.title.trim().toLowerCase() ? '' : heading
 	);
-	const { html: contentHtml, headings } = renderMarkdown(body);
+	const { html: contentHtml, headings } = renderMarkdown(
+		body,
+		getTranslation(locale, 'pages.blog.copy')
+	);
 
 	const siteTitle = getSiteTitle(locale);
 	const description = file.meta.description || BLOG_INDEX_DESCRIPTION;

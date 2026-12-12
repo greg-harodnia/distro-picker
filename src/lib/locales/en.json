@@ -47,6 +47,8 @@
             "likes": "likes",
             "like": "Like",
             "liked": "Liked",
+            "copy": "Copy",
+            "copied": "Copied!",
             "tocLabel": "Post sections"
         }
     },

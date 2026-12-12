@@ -17,6 +17,25 @@
 
 	const post = $derived(data.post);
 
+	/** Copies the code of the block whose copy button was clicked. */
+	async function handleCopy(e: MouseEvent) {
+		const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.code-copy');
+		const code = btn?.parentElement?.querySelector('pre')?.textContent;
+		if (!btn || !code) return;
+
+		try {
+			await navigator.clipboard.writeText(code);
+		} catch {
+			// The clipboard can be unavailable (insecure context) or denied; the
+			// block stays selectable, so copying by hand still works.
+			return;
+		}
+
+		const label = btn.textContent ?? '';
+		btn.textContent = $t('pages.blog.copied') ?? 'Copied!';
+		setTimeout(() => (btn.textContent = label), 2000);
+	}
+
 	// Separate key from the distro likes so the two systems don't collide.
 	const BLOG_LIKES_KEY = 'blog_likes';
 
@@ -115,6 +134,8 @@
 		image: `${siteUrl}/og-image.png`
 	});
 </script>
+
+<svelte:window onclick={handleCopy} />
 
 <JsonLd data={ldData} />
 
@@ -288,7 +309,8 @@
 		margin-bottom: 0;
 	}
 
-	.blog-prose :global(code) {
+	/* Inline code only: a block `<pre>` supplies its own padding and surface. */
+	.blog-prose :global(:not(pre) > code) {
 		font-family: var(--font-mono);
 		font-size: 0.875em;
 		background: var(--color-background-secondary);
@@ -313,12 +335,40 @@
 	}
 
 	.blog-prose :global(pre code) {
-		background: transparent;
-		padding: 0;
 		font-size: var(--text-sm);
 		color: inherit;
 		overflow-wrap: normal;
 		white-space: pre;
+	}
+
+	/* Positions the copy button in the block's top-right corner; the `<pre>`
+	   keeps its own margins, so the wrapper adds no spacing of its own. */
+	.blog-prose :global(.code-block) {
+		position: relative;
+	}
+
+	/* Deliberately short: it fits inside the block's own top padding, so the
+	   code keeps the same inset on all four sides. */
+	.blog-prose :global(.code-copy) {
+		position: absolute;
+		top: 2px;
+		right: 2px;
+		padding: 1px 6px;
+		font-family: var(--font-mono);
+		font-size: var(--text-xs);
+		line-height: 1.4;
+		color: #e6edf3;
+		background: #161b22;
+		border: 1px solid #30363d;
+		border-radius: var(--radius-sm);
+		cursor: pointer;
+		transition: border-color var(--transition-fast);
+	}
+
+	@media (hover: hover) {
+		.blog-prose :global(.code-copy:hover) {
+			border-color: #6e7681;
+		}
 	}
 
 	.blog-prose :global(.table-scroll) {
@@ -509,6 +559,12 @@
 
 		.blog-prose :global(pre) {
 			padding: var(--space-md);
+		}
+
+		/* Narrower blocks inset the code less, which is not enough room for the
+		   copy button, so it keeps the roomier top padding. */
+		.blog-prose :global(.code-block pre) {
+			padding-top: var(--space-lg);
 		}
 
 		.blog-prose :global(pre code) {

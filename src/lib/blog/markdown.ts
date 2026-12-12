@@ -43,8 +43,11 @@ function slugify(text: string): string {
  * Every heading gets an `id`, so any section can be linked to with a fragment
  * URL; only the `##` sections are collected, because those are the ones a
  * table of contents lists.
+ *
+ * `copyLabel` is the text of the copy button every code block gets, since this
+ * module has no locale of its own.
  */
-export function renderMarkdown(markdown: string): RenderedMarkdown {
+export function renderMarkdown(markdown: string, copyLabel = 'Copy'): RenderedMarkdown {
 	const headings: TocEntry[] = [];
 	const usedIds = new Set<string>();
 
@@ -71,6 +74,11 @@ export function renderMarkdown(markdown: string): RenderedMarkdown {
 		table(this: Renderer, token: Tokens.Table): string {
 			const table = Renderer.prototype.table.call(this, token);
 			return `<div class="table-scroll" role="region" aria-label="Scrollable table" tabindex="0">${table}</div>`;
+		},
+		code(this: Renderer, token: Tokens.Code): string {
+			const pre = Renderer.prototype.code.call(this, token);
+			// The wrapper stacks the copy button above the block.
+			return `<div class="code-block"><button class="code-copy" type="button">${copyLabel}</button>${pre}</div>`;
 		},
 		image(this: Renderer, token: Tokens.Image): string {
 			const html = Renderer.prototype.image.call(this, token);
