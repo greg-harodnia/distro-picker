@@ -60,7 +60,7 @@ cat /sys/module/zswap/parameters/enabled
 `N` means disabled. To turn it on permanently, open `/etc/default/grub` with `sudo nano /etc/default/grub` and add the parameters to `GRUB_CMDLINE_LINUX_DEFAULT` (before the closing quotes):
 
 ```
-GRUB_CMDLINE_LINUX_DEFAULT="quiet splash zswap.enabled=1 zswap.compressor=zstd"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash zswap.enabled=1 zswap.compressor=lz4"
 ```
 
 Then apply the change and reboot:
@@ -69,7 +69,7 @@ Then apply the change and reboot:
 sudo update-grub
 ```
 
-`zstd` gives the best compression ratio, which is what you want with 2–8 GB of RAM or a slow disk. On a desktop with more than 8 GB, `lz4` is the better trade: it decompresses at memory speed, so returning to a swapped-out app feels instant.
+The `lz4` algorithm has very low CPU overhead while still offering a decent compression ratio and fast decompression speeds. It's the safest choice for most scenarios. 
 
 ## Enable natural scrolling
 
