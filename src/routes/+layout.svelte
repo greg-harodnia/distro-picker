@@ -11,7 +11,7 @@
 	import { initTheme } from '$lib/stores/theme';
 	import { warmUp } from '$lib/utils/warmup';
 	import JsonLd from '$lib/components/JsonLd.svelte';
-	import { SITE_URL as siteUrl, SEO_KEYWORDS } from '$lib/seo';
+	import { SITE_URL as siteUrl } from '$lib/seo';
 
 	// Defer analytics/speed insights to idle time to reduce TBT on first load
 	let analyticsInjected = false;
@@ -55,11 +55,21 @@
 		description?: string;
 	});
 
+	// `baseTitle` is the brand: it names the `<h1>`, the Organization/WebSite
+	// nodes and `og:site_name`. `seoTitle` is the longer search-facing form
+	// used for `<title>`/`og:title`, so the home page can carry the phrases
+	// people search for ("distro chooser", "distro finder") without renaming
+	// the app itself.
 	let baseTitle = $derived($appTitle);
-	let description = $derived($t('app.description'));
+	let seoTitle = $derived($t('app.seoTitle') || baseTitle);
 
-	let pageTitle = $derived(seo.title || baseTitle);
-	let pageDescription = $derived(seo.description || description);
+	// The same split for the description: the visible subtitle stays one short
+	// sentence, the meta description gets room for the search phrasing.
+	let description = $derived($t('app.description'));
+	let seoDescription = $derived($t('app.seoDescription') || description);
+
+	let pageTitle = $derived(seo.title || seoTitle);
+	let pageDescription = $derived(seo.description || seoDescription);
 
 	let pathname = $derived($page.url.pathname);
 
@@ -146,7 +156,6 @@
 	<!-- Basic Meta -->
 	<title>{pageTitle || ''}</title>
 	<meta name="description" content={pageDescription} />
-	<meta name="keywords" content={SEO_KEYWORDS}>
 	<meta name="author" content={baseTitle}>
 	<meta name="robots" content="index, follow">
 	
@@ -183,7 +192,8 @@
 		reads `WebSite` from the domain home page, so the site node is emitted on
 		`/` alone — `/be` is a subdirectory and a second block there would have
 		the site compete with itself. This is the only `WebSite` block in the app.
-		`name`/`description` mirror the meta tags above; `alternateName` offers a
+		`name` is the brand (`baseTitle`, the same string the `<h1>` renders) and
+		`description` the page's meta description; `alternateName` offers a
 		shorter brand form, deliberately not the bare host: a lowercase domain in
 		`alternateName` is Google's documented last-resort name preference, which
 		is how the SERP came to show the domain right above its own URL.
@@ -201,15 +211,7 @@
 								url: `${siteUrl}/`,
 								alternateName: ['Distro Picker'],
 								description: pageDescription,
-								inLanguage: $locale,
-								potentialAction: {
-									'@type': 'SearchAction',
-									target: {
-										'@type': 'EntryPoint',
-										urlTemplate: `${siteUrl}/?q={search_term_string}`
-									},
-									'query-input': 'required name=search_term_string'
-								}
+								inLanguage: $locale
 							}
 						]
 					: []),

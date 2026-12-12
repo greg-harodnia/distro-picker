@@ -27,12 +27,32 @@
 
 	let { data }: { data: PageData } = $props();
 
-	// ItemList only: the `WebSite` site-name node lives in `+layout.svelte` and
-	// is emitted on `/` alone, so the subdomain has exactly one site-name block
-	// (Google ignores `WebSite` markup on subdirectories like `/be` anyway).
+	// The page describes two things: the picker itself (`WebApplication`) and
+	// the catalogue it lists (`ItemList`). The `WebSite` site-name node is not
+	// here — it lives in `+layout.svelte` and is emitted on `/` alone, so the
+	// subdomain has exactly one site-name block (Google ignores `WebSite`
+	// markup on subdirectories like `/be` anyway).
 	let ldData = $derived({
 		"@context": "https://schema.org",
 		"@graph": [
+			{
+				"@type": "WebApplication",
+				name: $appTitle,
+				// This locale's own home page (matches `<link rel="canonical">`).
+				url: `${siteUrl}${localePath('/', $locale)}`,
+				description: $t('app.seoDescription') ?? '',
+				applicationCategory: "UtilitiesApplication",
+				operatingSystem: "Any",
+				browserRequirements: "Requires JavaScript",
+				isAccessibleForFree: true,
+				inLanguage: $locale,
+				featureList: [
+					"Find and pick the right Linux distro for your needs",
+					"Filter Linux distributions by purpose, release model, desktop environment and base",
+					"Guided quiz that recommends a distribution",
+					"Distribution pages with screenshots, specifications and project links"
+				]
+			},
 			{
 				"@type": "ItemList",
 				"numberOfItems": allDistros.length,

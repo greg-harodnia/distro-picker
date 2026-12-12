@@ -37,7 +37,7 @@
 </script>
 
 <section class="tier tier--{tier}" hidden={visibleCount === 0}>
-	<h3 class="tier-heading">
+	<h2 class="tier-heading">
 		<button
 			type="button"
 			class="tier-header"
@@ -50,7 +50,7 @@
 			<span class="tier-count mono-label">{visibleCount}</span>
 			<ChevronDownIcon size={18} strokeWidth={1.75} class="chevron{open ? ' open' : ''}" />
 		</button>
-	</h3>
+	</h2>
 
 	<!-- Kept mounted (only hidden) so the card images stay loaded and don't
 	     re-fetch/re-flash every time the section is expanded or re-shown. -->
