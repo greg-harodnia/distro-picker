@@ -1,18 +1,14 @@
 ---
-title: Welcome
+title: Linux for beginners: what to know before you pick
 date: 2026-09-23
-updated: 2026-10-20
-description: What this distro picker is and isn't, how big Linux really is, dual-boot and Secure Boot tips, and the apps we recommend.
+updated: 2026-12-13
+description: How big Linux really is and why it is less popular than Windows, dual-boot and Secure Boot tips, and the apps we recommend.
 pinned: true
 ---
 
-# Welcome
+# Linux for beginners: what to know before you pick
 
 Not sure which Linux distribution to use? [Distro Picker](/) is a distro finder and quick quiz built to match beginners with the right distro. 
-
-## Why some distributions aren't listed
-
-The picker doesn't include other popular distributions (*like Ubuntu (and flavors), Debian, MX Linux, Manjaro, elementaryOS, Solus, Garuda Linux, ChimeraOS, Linux Lite and so on*), advanced distributions (*like Arch Linux, NixOS, Gentoo, Void, Artix, Slackware*), enterprise-level distributions (*like Red Hat, AlmaLinux, Rocky Linux*) or niche distributions (*like Kali, Alpine*), as it's intended for complete beginners and aims to simplify the choice. At the end of the day, most Linux distributions share (distribute) the same technologies and are very similar. Is it important which distro you pick? No, as long as it does the job you want it to do. Does it matter what desktop environment, package manager, and other essential components it has? No, unless you need to use some specifically. What, then, should one pay attention to when choosing a distro? What it feels like, that's all. You'll be able to do the same things on most distros. The differences come down to how ready-made they are (as opposed to vanilla, where you need to manually configure everything) and how they look and feel.
 
 ## How big is Linux?
 

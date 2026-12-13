@@ -12,6 +12,7 @@
 	import MastheadTitle from "$lib/components/MastheadTitle.svelte";
 	import JsonLd from "$lib/components/JsonLd.svelte";
 	import CloseIcon from "$lib/components/icons/CloseIcon.svelte";
+	import ChevronDownIcon from "$lib/components/icons/ChevronDownIcon.svelte";
 	import { dragScroll } from "$lib/actions/dragScroll";
 	import { whenIdle } from "$lib/utils/warmup";
 
@@ -74,6 +75,7 @@
 
 	let quickTestOpen = $state(false);
 	let contactModalOpen = $state(false);
+	let aboutOpen = $state(false);
 	let openGroup = $state<string | null>(null);
 
 	// Tier sections start expanded. `expandedTiers` is `null` until the visitor
@@ -293,6 +295,36 @@
 				{/each}
 			</section>
 
+			<!-- The page's only prose: "why some distributions aren't listed",
+			     collapsed behind the shared disclosure control (see app.css). It
+			     sits inside <main> — unlike the lazily-imported modals below,
+			     which are nowhere in the HTML — and the text ships in the
+			     prerendered HTML even while collapsed, so crawlers read the page
+			     as a topic, not just a list of names. -->
+			<section class="about" aria-labelledby="about-heading">
+				<h2 class="about__heading" id="about-heading">
+					<button
+						type="button"
+						class="disclosure-toggle about__toggle"
+						onclick={() => (aboutOpen = !aboutOpen)}
+						aria-expanded={aboutOpen}
+					>
+						<span>{$t('app.about.title')}</span>
+						<ChevronDownIcon
+							size={18}
+							strokeWidth={1.75}
+							class="chevron{aboutOpen ? ' open' : ''}"
+						/>
+					</button>
+				</h2>
+				<div class="collapse" class:collapsed={!aboutOpen}>
+					<div class="collapse__clip">
+						<div class="about__body">
+							<p class="about__text">{$t('app.about.content')}</p>
+						</div>
+					</div>
+				</div>
+			</section>
 		</div>
 		</main>
 
@@ -308,12 +340,6 @@
 				</svg>
 				<span>{$t('modals.contact.title')}</span>
 			</button>
-			<a
-				class="footer-link mono-label"
-				href={`${base}${localePath('/blog/welcome-to-distro-picker', $locale)}`}
-			>
-				{$t('pages.blog.whyNotOtherDistros')}
-			</a>
 		</footer>
 
 	{#if quickTestOpen}
@@ -365,15 +391,13 @@
 	.site-footer {
 		display: flex;
 		align-items: center;
-		justify-content: flex-start;
 		gap: var(--space-lg);
-		margin-top: var(--space-3xl);
-		padding-top: var(--space-lg);
-		border-top: 1px solid var(--line);
+		margin-top: var(--space-xl);
+		/* padding-top: var(--space-lg); */
+		/* border-top: 1px solid var(--line); */
 	}
 
-	.footer-contact,
-	.footer-link {
+	.footer-contact {
 		display: inline-flex;
 		align-items: center;
 		gap: var(--space-sm);
@@ -382,13 +406,8 @@
 		padding: 0;
 	}
 
-	.footer-link {
-		text-decoration: none;
-	}
-
 	@media (hover: hover) {
-		.footer-contact:hover,
-		.footer-link:hover {
+		.footer-contact:hover {
 			color: var(--color-text);
 		}
 	}
@@ -443,7 +462,38 @@
 	}
 
 	.content {
-		margin-bottom: var(--space-3xl);
+		margin-bottom: var(--space-xl);
+	}
+
+	/* The page's only prose, opened on demand. The toggle and the collapse
+	   mechanics are shared with the tier sections (see the `Disclosure` block
+	   in app.css), so only the type scale and the prose are local. */
+	.about {
+		margin-top: var(--space-xl);
+	}
+
+	.about__heading {
+		margin: 0;
+		font-size: inherit;
+	}
+
+	.about__toggle {
+		font-size: var(--text-lg);
+	}
+
+	.about__body {
+		padding: var(--space-md) 0;
+	}
+
+	.about__text {
+		margin: 0 0 var(--space-md);
+		color: var(--color-text-secondary);
+		font-size: var(--text-base);
+		line-height: var(--line-height-relaxed);
+	}
+
+	.about__text:last-child {
+		margin-bottom: 0;
 	}
 
 	.no-results {
