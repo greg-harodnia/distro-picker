@@ -211,7 +211,7 @@
             "userbasePostfix": "k"
         },
         "nobara": {
-            "description": "A gaming distro with a mutable core system, giving you full control. It was developed by the creator of Proton-GE, a utility at the heart of Linux gaming, and features both PC and handheld versions. It gives you the full power of Fedora, but comes with graphics drivers and gaming software preinstalled on top of that. It may have some update friction if it is updated rarely. Its standard .iso images cover both standard and Nvidia installations.",
+            "description": "A cozy gaming distro perfect for both gaming and everyday personal use. Developed by the creator of Proton-GE—a utility at the heart of Linux gaming—it features both PC and handheld editions. It gives you the full power of Fedora with gaming software preinstalled. It comes with its own App Center for system updates and Bazaar for other applications. Its standard ISO images cover both AMD/Intel and Nvidia installations.",
             "userbasePostfix": "k"
         },
         "pikaos": {
