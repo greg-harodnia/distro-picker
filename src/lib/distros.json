@@ -19,7 +19,10 @@
       "based_on": "Ubuntu",
       "userbase_number": "~2-5",
       "secure_boot": true,
-      "swap_strategy": "swap-file"
+      "swap_strategy": "swap-file",
+      "countries_of_origin": [
+        "ireland"
+      ]
     },
     {
       "id": "fedora",
@@ -46,7 +49,10 @@
       "based_on": "independent",
       "userbase_number": "~0.5-1.2",
       "secure_boot": true,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "usa"
+      ]
     },
     {
       "id": "kubuntu",
@@ -64,7 +70,10 @@
       "based_on": "Ubuntu",
       "userbase_number": "~0.5-1",
       "secure_boot": true,
-      "swap_strategy": "swap-file"
+      "swap_strategy": "swap-file",
+      "countries_of_origin": [
+        "isle-of-man"
+      ]
     },
     {
       "id": "cachyos",
@@ -89,7 +98,10 @@
       "based_on": "Arch Linux",
       "userbase_number": "~300-600",
       "secure_boot": false,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "germany"
+      ]
     },
     {
       "id": "endeavouros",
@@ -115,7 +127,10 @@
       "based_on": "Arch Linux",
       "userbase_number": "~100-300",
       "secure_boot": false,
-      "swap_strategy": "none"
+      "swap_strategy": "none",
+      "countries_of_origin": [
+        "netherlands"
+      ]
     },
     {
       "id": "tuxedo",
@@ -133,7 +148,10 @@
       "based_on": "Debian Testing",
       "userbase_number": "~100",
       "secure_boot": false,
-      "swap_strategy": "swap-file"
+      "swap_strategy": "swap-file",
+      "countries_of_origin": [
+        "germany"
+      ]
     },
     {
       "id": "zorin",
@@ -151,7 +169,10 @@
       "based_on": "Ubuntu",
       "userbase_number": "~0.5-1",
       "secure_boot": true,
-      "swap_strategy": "swap-file"
+      "swap_strategy": "swap-file",
+      "countries_of_origin": [
+        "ireland"
+      ]
     },
     {
       "id": "popos",
@@ -169,7 +190,10 @@
       "based_on": "Ubuntu",
       "userbase_number": "~300-500",
       "secure_boot": false,
-      "swap_strategy": "zram-and-swap-partition"
+      "swap_strategy": "zram-and-swap-partition",
+      "countries_of_origin": [
+        "usa"
+      ]
     },
     {
       "id": "ultramarine",
@@ -191,7 +215,10 @@
       "based_on": "Fedora",
       "userbase_number": "~10",
       "secure_boot": true,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "thailand"
+      ]
     },
     {
       "id": "omarchy",
@@ -209,7 +236,10 @@
       "based_on": "Arch Linux",
       "userbase_number": "~80-250",
       "secure_boot": false,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "denmark"
+      ]
     },
     {
       "id": "aurora",
@@ -230,7 +260,10 @@
       "userbase_number": "~3",
       "secure_boot": true,
       "swap_strategy": "zram",
-      "disabled": true
+      "disabled": true,
+      "countries_of_origin": [
+        "global"
+      ]
     },
     {
       "id": "rakuos",
@@ -253,7 +286,10 @@
       "based_on": "Fedora Atomic",
       "userbase_number": "~1",
       "secure_boot": true,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "unknown"
+      ]
     },
     {
       "id": "kde-linux",
@@ -273,7 +309,10 @@
       "ease_of_use": 5.0,
       "based_on": "independent",
       "secure_boot": true,
-      "swap_strategy": "zram-and-swap-file"
+      "swap_strategy": "zram-and-swap-file",
+      "countries_of_origin": [
+        "global"
+      ]
     },
     {
       "id": "kalpa",
@@ -293,7 +332,10 @@
       "based_on": "openSUSE MicroOS + openSUSE Tumbleweed",
       "secure_boot": true,
       "swap_strategy": "zram",
-      "disabled": true
+      "disabled": true,
+      "countries_of_origin": [
+        "germany"
+      ]
     },
     {
       "id": "openSUSE",
@@ -315,7 +357,10 @@
       "based_on": "independent",
       "userbase_number": "~0.5-1",
       "secure_boot": true,
-      "swap_strategy": "swap-partition"
+      "swap_strategy": "swap-partition",
+      "countries_of_origin": [
+        "germany"
+      ]
     },
     {
       "id": "steamos",
@@ -335,7 +380,10 @@
       "based_on": "independent",
       "userbase_number": "~5",
       "secure_boot": false,
-      "swap_strategy": "zram-and-swap-file"
+      "swap_strategy": "zram-and-swap-file",
+      "countries_of_origin": [
+        "usa"
+      ]
     },
     {
       "id": "nobara",
@@ -355,7 +403,10 @@
       "based_on": "Fedora",
       "userbase_number": "~25",
       "secure_boot": false,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "usa"
+      ]
     },
     {
       "id": "pikaos",
@@ -378,7 +429,10 @@
       "based_on": "Debian Unstable",
       "userbase_number": "~10",
       "secure_boot": false,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "united-kingdom"
+      ]
     },
     {
       "id": "bazzite",
@@ -400,7 +454,10 @@
       "based_on": "Fedora Atomic",
       "userbase_number": "~100",
       "secure_boot": true,
-      "swap_strategy": "zram"
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "global"
+      ]
     },
     {
       "id": "lubuntu",
@@ -419,7 +476,11 @@
       "based_on": "Ubuntu",
       "userbase_number": "~500",
       "secure_boot": true,
-      "swap_strategy": "swap-file"
+      "swap_strategy": "swap-file",
+      "countries_of_origin": [
+        "france",
+        "taiwan"
+      ]
     },
     {
       "id": "antiX",
@@ -440,7 +501,10 @@
       "based_on": "Debian",
       "userbase_number": "~100",
       "secure_boot": false,
-      "swap_strategy": "none"
+      "swap_strategy": "none",
+      "countries_of_origin": [
+        "greece"
+      ]
     }
   ]
 }

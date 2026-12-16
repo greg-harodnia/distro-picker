@@ -29,4 +29,5 @@ export interface Distro {
 	userbase_number?: string;
 	secure_boot?: boolean;
 	swap_strategy?: 'swap-partition' | 'swap-file' | 'zram' | 'none' | 'zram-and-swap-file' | 'zram-and-swap-partition';
+	countries_of_origin?: string[];
 }

@@ -34,6 +34,10 @@
 	let translatedSwapStrategy = $derived(
 		distro.swap_strategy ? $t(`modals.distro.swap.${distro.swap_strategy}`) as string : ''
 	);
+
+	let translatedCountries = $derived(
+		distro.countries_of_origin?.map((country) => $t(`countries.${country}`) || humanizeId(country)) ?? []
+	);
 </script>
 
 <div class="distro-details">
@@ -81,6 +85,13 @@
 			<div class="spec">
 				<span class="spec-label mono-label">{$t('modals.distro.swapStrategy')}</span>
 				<span class="spec-value">{translatedSwapStrategy}</span>
+			</div>
+		{/if}
+
+		{#if translatedCountries.length > 0}
+			<div class="spec">
+				<span class="spec-label mono-label">{$t('modals.distro.countryOfOrigin')}</span>
+				<span class="spec-value">{translatedCountries.join(', ')}</span>
 			</div>
 		{/if}
 	</div>

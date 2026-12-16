@@ -231,6 +231,21 @@
             "userbasePostfix": "k"
         }
     },
+    "countries": {
+        "ireland": "Ireland",
+        "usa": "USA",
+        "isle-of-man": "Isle of Man",
+        "germany": "Germany",
+        "netherlands": "Netherlands",
+        "thailand": "Thailand",
+        "denmark": "Denmark",
+        "global": "Global",
+        "unknown": "Unknown",
+        "united-kingdom": "United Kingdom",
+        "france": "France",
+        "taiwan": "Taiwan",
+        "greece": "Greece"
+    },
     "modals": {
         "distro": {
             "basedOn": "Based on:",
@@ -240,6 +255,7 @@
             "userbase": "Userbase:",
             "secureBoot": "Secure Boot support:",
             "swapStrategy": "Swap:",
+            "countryOfOrigin": "Country of origin:",
             "yes": "Yes",
             "no": "No",
             "swap": {
