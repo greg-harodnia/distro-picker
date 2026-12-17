@@ -491,7 +491,7 @@
         "point-release"
       ],
       "logo": "/antiX.webp",
-      "tier": "other",
+      "tier": "less-popular",
       "desktops": [
         "Fluxbox",
         "IceWM",
