@@ -8,10 +8,8 @@ export const BLOG_INDEX_DESCRIPTION =
 // ---- Server-only entry point ----
 //
 // The markdown files are imported as raw strings *only here*, from modules
-// that run on the server (page loads / endpoints). Nothing forces them into
-// the client bundle, and no post content is part of the initial SSR HTML:
-// blog pages are dynamic and their loaders run — and therefore fetch the
-// markdown — exactly when a visitor navigates to a blog page.
+// that run on the server (page loads / endpoints). Nothing forces them into the
+// client bundle: blog pages are prerendered from this data at build time.
 
 const rawModules = import.meta.glob('/src/lib/blog/posts/*.md', {
 	query: '?raw',
@@ -107,7 +105,7 @@ function pickFile(slug: string, lang: Language): { file: BlogPostFile; usingFall
 	return { file: any, usingFallback: true };
 }
 
-function getAllSlugs(): string[] {
+export function getPostSlugs(): string[] {
 	return [...new Set(allFiles.map((f) => f.slug))];
 }
 
@@ -118,7 +116,7 @@ function getAllSlugs(): string[] {
 export function listPosts(lang: Language): BlogPostSummary[] {
 	const summaries: BlogPostSummary[] = [];
 
-	for (const slug of getAllSlugs()) {
+	for (const slug of getPostSlugs()) {
 		const files = filesForSlug(slug).filter((f) => f.body.trim().length > 0);
 		if (files.length === 0) continue;
 

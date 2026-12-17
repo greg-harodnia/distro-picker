@@ -41,11 +41,9 @@ bun --bun vite preview
 
 - **Order matters.** Vercel applies *every* matching rule and, for the same
   header key, the **last** match wins. The generic page rule
-  (`/((?!api|blog|be/api|be/blog).*)`) therefore has to stay **above** the asset
-  rules — otherwise it overwrites their longer TTLs. The negative lookahead
-  covers the locale-prefixed twins too: dynamic routes are reachable at both
-  `/blog/...` and `/be/blog/...`, and only the prefixed ones would otherwise
-  fall into the day-long HTML rule.
+  (`/((?!api|be/api).*)`) therefore has to stay **above** the asset rules —
+  otherwise it overwrites their longer TTLs. It covers the prerendered blog
+  pages at both `/blog/...` and `/be/blog/...`, while API routes stay excluded.
 - **Fonts are self-hosted** in `static/fonts/` and cached for a year
   (`max-age=31536000`). Their filenames are not content-hashed, so a font
   update only reaches returning visitors after the TTL expires.
@@ -68,9 +66,9 @@ bun --bun vite preview
 | `/internal/immutable/*` (JS/CSS) | 1 year, immutable (set by `adapter-vercel`) |
 | `/fonts/*.woff2` | 1 year |
 | `/screenshots/*/*`, `/*.webp`, `/*.svg`, `/*.png` | 7 days |
-| HTML pages | 1 day, stale-while-revalidate 7 days |
+| HTML pages (including `/blog` and `/be/blog`) | 1 day, stale-while-revalidate 7 days |
 | `/api/likes` (GET) | 6 hours, stale-while-revalidate 1 hour (set by the handler) |
-| `/blog/*` (and their `/be/...` twins) | 1 minute, stale-while-revalidate 5 minutes (set by the server `load`) |
+| `/api/blog/stats` (GET) | 6 hours, stale-while-revalidate 1 hour (set by the handler) |
 | Other `/api/*` | not cached |
 
 ## 📝 Blog
@@ -87,7 +85,7 @@ posts/
   - `updated` is the last meaningful edit; it becomes the schema.org `dateModified` of the `BlogPosting`. Leave it out (or stale) and search engines keep seeing the post as untouched since `date`.
 - A post is served in the URL's locale; if no `<slug>.<lang>.md` exists, the English file is used as the default fallback.
 - Post images live in `static/blog/images/` and are embedded with a root-absolute path, e.g. `![OpenGL](/blog/images/opengl.webp)`. The path has to start with `/blog/images/` because a post is reachable both as `/blog/<slug>` and `/be/blog/<slug>`, so a relative path would resolve against a different directory per locale. Vercel caches these files for 7 days (see `vercel.json`).
-- Blog pages are **dynamic** (`prerender = false`): the markdown is read and rendered by the server on each request, so it is part of the SSR response (not baked into the build output) and blog pages stay indexable (canonical, hreflang, JSON-LD `BlogPosting`).
+- Blog pages are **prerendered** (`prerender = true`): the markdown is read and rendered into static HTML at build time, so every post and the index keep canonical, hreflang and JSON-LD `BlogPosting` while loading from the edge with no serverless cold start. View/like counters are fetched in the browser after hydration through `/api/blog/stats` (on the index) or `/api/blog/<slug>/stats` (on a post).
 - **Views & likes** are stored in Supabase. Apply the migrations in `supabase/migrations/` in order (`0001`–`0004`) in your Supabase project (SQL editor). Without them, the counters simply show 0 and the current visit/like is still tracked locally.
 
 ## 📁 Project Structure
@@ -173,7 +171,7 @@ distro-picker/
 │       └── [[lang]]/             # Optional locale segment
 │           ├── +page.server.ts
 │           ├── +page.svelte
-│           ├── blog/             # Dynamic (prerender = false)
+│           ├── blog/             # Prerendered (prerender = true)
 │           │   ├── +page.server.ts
 │           │   ├── +page.svelte
 │           │   └── [slug]/{+page.server.ts,+page.svelte}

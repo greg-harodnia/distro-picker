@@ -60,6 +60,17 @@ export async function sendMessage(name: string, email: string, message: string):
 
 // ---- Blog views & likes ----
 
+export async function fetchAllBlogStats(): Promise<BlogStats[]> {
+	try {
+		const res = await fetch('/api/blog/stats');
+		if (!res.ok) return [];
+		const { stats } = await res.json();
+		return Array.isArray(stats) ? stats : [];
+	} catch {
+		return [];
+	}
+}
+
 export async function fetchBlogStats(slug: string): Promise<BlogStats | null> {
 	try {
 		const res = await fetch(`/api/blog/${encodeURIComponent(slug)}/stats`);

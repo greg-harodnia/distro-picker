@@ -1,12 +1,13 @@
 import { error } from '@sveltejs/kit';
-import { getPost, toDetail, BLOG_INDEX_DESCRIPTION } from '$lib/blog/content';
+import { getPost, getPostSlugs, toDetail, BLOG_INDEX_DESCRIPTION } from '$lib/blog/content';
 import { renderMarkdown } from '$lib/blog/markdown';
 import { loadTranslation, getTranslation } from '$lib/i18n/translations';
 import { getSiteTitle } from '$lib/i18n/locale';
 
-// Blog pages are intentionally dynamic: the markdown is fetched and rendered
-// when a visitor opens the post, not baked into the initial SSR HTML.
-export const prerender = false;
+export const prerender = true;
+
+export const entries = () =>
+	getPostSlugs().flatMap((slug) => [{ slug }, { slug, lang: 'be' }]);
 
 export async function load({ params }) {
 	const locale = params.lang === 'be' ? 'be' : 'en';

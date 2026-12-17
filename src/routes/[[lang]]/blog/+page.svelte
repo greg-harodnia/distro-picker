@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { base } from '$app/paths';
 	import type { PageData } from './$types';
 	import PageTopBar from '$lib/components/PageTopBar.svelte';
@@ -6,29 +7,21 @@
 	import HeartIcon from '$lib/components/icons/HeartIcon.svelte';
 	import { t, locale, localePath } from '$lib/i18n/locale';
 	import { formatDate } from '$lib/utils';
-	import type { BlogStats } from '$lib/supabase';
+	import { fetchAllBlogStats, type BlogStats } from '$lib/supabase';
 
 	let { data }: { data: PageData } = $props();
 
-	// Stats are streamed after the post list so a slow Supabase query never
-	// blocks the blog route. Start at zero during SSR, then fill them in when
-	// the deferred server value arrives in the browser.
+	// The blog index is prerendered, so the post list ships as static HTML and
+	// stats can't be part of the server load. Counters start at zero and fill
+	// in after hydration, when the cached stats response arrives.
 	let stats = $state<BlogStats[]>([]);
-	$effect(() => {
-		let cancelled = false;
-		const result = data.stats;
 
-		if (Array.isArray(result)) {
-			stats = result;
-		} else {
-			void result
-				.then((next) => {
-					if (!cancelled) stats = next;
-				})
-				.catch(() => {
-					if (!cancelled) stats = [];
-				});
-		}
+	onMount(() => {
+		let cancelled = false;
+
+		void fetchAllBlogStats().then((next) => {
+			if (!cancelled) stats = next;
+		});
 
 		return () => {
 			cancelled = true;

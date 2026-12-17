@@ -2,7 +2,7 @@
 
 ## Stack
 - Local tooling: **bun** — `bun install`, `bun run dev`, `bun run build`.
-- Server: **Vercel** (SvelteKit via `@sveltejs/adapter-vercel`; routes are prerendered by default, blog is dynamic) and **Supabase** (distro likes, blog views/likes, contact messages).
+- Server: **Vercel** (SvelteKit via `@sveltejs/adapter-vercel`; pages are prerendered) and **Supabase** (distro likes, blog views/likes, contact messages).
 - Response headers and cache policy for static assets live in `vercel.json`.
 
 ## Verify
