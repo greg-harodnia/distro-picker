@@ -2,7 +2,7 @@
     "app": {
         "title": "Linux Distro Picker",
         "description": "A distro chooser with a short quiz",
-        "seoTitle": "Linux Distro Picker — Distro Chooser",
+        "seoTitle": "Linux Distro Picker — find your match with a Distro Chooser",
         "seoDescription": "A beginner-friendly Linux distro chooser: answer a few questions or filter by desktop, release model and purpose to find the distro that fits you.",
         "failedToLoad": "Failed to Load Data",
         "noResults": "No distributions match your selected criteria.",

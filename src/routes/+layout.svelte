@@ -10,8 +10,7 @@
 	import type { Language } from '$lib/locales/types';
 	import { initTheme } from '$lib/stores/theme';
 	import { warmUp } from '$lib/utils/warmup';
-	import JsonLd from '$lib/components/JsonLd.svelte';
-	import { SITE_URL as siteUrl } from '$lib/seo';
+	import { SITE_URL as siteUrl, serializeJsonLd, type SeoData } from '$lib/seo';
 
 	// Defer analytics/speed insights to idle time to reduce TBT on first load
 	let analyticsInjected = false;
@@ -50,10 +49,7 @@
 		setLocale(data.locale);
 	});
 
-	let seo = $derived(($page.data['seo'] || {}) as {
-		title?: string;
-		description?: string;
-	});
+	let seo = $derived(($page.data['seo'] || {}) as SeoData);
 
 	// `baseTitle` is the brand: it names the `<h1>`, the Organization/WebSite
 	// nodes and `og:site_name`. `seoTitle` is the longer search-facing form
@@ -100,6 +96,36 @@
 	// `website`. `enPath` has the locale prefix stripped, so one regex covers
 	// both `/blog/x` and `/be/blog/x`.
 	let ogType = $derived(/^\/blog\/[^/]+$/.test(enPath) ? 'article' : 'website');
+
+	// One JSON-LD graph per page: site nodes plus the route's own nodes. A
+	// single script rendered from this layout's `<svelte:head>` keeps the
+	// prerendered and hydrated head in sync (extra `<svelte:head>` blocks in
+	// child components made hydration fail and left duplicate canonical tags).
+	let jsonLd = $derived({
+		'@context': 'https://schema.org',
+		'@graph': [
+			...(pathname === '/'
+				? [
+						{
+							'@type': 'WebSite',
+							name: baseTitle,
+							// Canonical home page (matches `<link rel="canonical">`).
+							url: `${siteUrl}/`,
+							alternateName: ['Distro Picker'],
+							description: pageDescription,
+							inLanguage: $locale
+						}
+					]
+				: []),
+			{
+				'@type': 'Organization',
+				name: baseTitle,
+				url: `${siteUrl}/`,
+				logo: `${siteUrl}/linux.webp`
+			},
+			...(seo.jsonLd ?? [])
+		]
+	});
 
 	function langHref(lang: Language): string {
 		return siteUrl + (lang === 'en' ? enPath : bePath);
@@ -188,42 +214,17 @@
 	<link rel="alternate" hreflang="x-default" href={langHref('en')} />
 
 	<!--
-		Site-level JSON-LD. Google supports one site name per subdomain and only
-		reads `WebSite` from the domain home page, so the site node is emitted on
-		`/` alone — `/be` is a subdirectory and a second block there would have
-		the site compete with itself. This is the only `WebSite` block in the app.
-		`name` is the brand (`baseTitle`, the same string the `<h1>` renders) and
-		`description` the page's meta description; `alternateName` offers a
-		shorter brand form, deliberately not the bare host: a lowercase domain in
-		`alternateName` is Google's documented last-resort name preference, which
-		is how the SERP came to show the domain right above its own URL.
+		Site + route JSON-LD in one graph. Google supports one site name per
+		subdomain and only reads `WebSite` from the domain home page, so the
+		site node is emitted on `/` alone — `/be` is a subdirectory and a second
+		block there would have the site compete with itself. `name` is the brand
+		(`baseTitle`, the same string the `<h1>` renders) and `description` the
+		page's meta description; `alternateName` offers a shorter brand form,
+		deliberately not the bare host: a lowercase domain in `alternateName` is
+		Google's documented last-resort name preference, which is how the SERP
+		came to show the domain right above its own URL.
 	-->
-	<JsonLd
-		data={{
-			'@context': 'https://schema.org',
-			'@graph': [
-				...(pathname === '/'
-					? [
-							{
-								'@type': 'WebSite',
-								name: baseTitle,
-								// Canonical home page (matches `<link rel="canonical">`).
-								url: `${siteUrl}/`,
-								alternateName: ['Distro Picker'],
-								description: pageDescription,
-								inLanguage: $locale
-							}
-						]
-					: []),
-				{
-					'@type': 'Organization',
-					name: baseTitle,
-					url: `${siteUrl}/`,
-					logo: `${siteUrl}/linux.webp`
-				}
-			]
-		}}
-	/>
+	{@html `<script type="application/ld+json">${serializeJsonLd(jsonLd)}</script>`}
 
 	<!-- Open Graph Locales -->
 	<meta property="og:locale" content={contentLocale === 'en' ? 'en_US' : contentLocale === 'be' ? 'be_BY' : contentLocale}>

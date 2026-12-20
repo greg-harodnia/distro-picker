@@ -2,16 +2,14 @@
 	import { onMount } from 'svelte';
 	import type { PageData } from './$types';
 	import BackLink from '$lib/components/BackLink.svelte';
-	import JsonLd from '$lib/components/JsonLd.svelte';
 	import PageTopBar from '$lib/components/PageTopBar.svelte';
 	import PostToc from '$lib/components/PostToc.svelte';
 	import ScrollProgress from '$lib/components/ScrollProgress.svelte';
 	import EyeIcon from '$lib/components/icons/EyeIcon.svelte';
 	import HeartIcon from '$lib/components/icons/HeartIcon.svelte';
-	import { t, locale, localePath, appTitle } from '$lib/i18n/locale';
+	import { t, locale } from '$lib/i18n/locale';
 	import { fetchBlogStats, addBlogView, incrementBlogLikes } from '$lib/supabase';
 	import { formatDate, readLikedIds, setLikedId, toggleLike } from '$lib/utils';
-	import { SITE_URL as siteUrl } from '$lib/seo';
 
 	let { data }: { data: PageData } = $props();
 
@@ -107,37 +105,9 @@
 
 		liking = false;
 	}
-
-	// Fallback posts are English content served under `/be`; point the schema at
-	// the English original so it matches the canonical link the layout emits.
-	let blogPath = $derived(
-		post.usingFallback ? `/blog/${post.slug}` : localePath(`/blog/${post.slug}`, $locale)
-	);
-
-	let ldData = $derived({
-		'@context': 'https://schema.org',
-		'@type': 'BlogPosting',
-		mainEntityOfPage: `${siteUrl}${blogPath}`,
-		headline: post.meta.title,
-		description: post.meta.description,
-		datePublished: post.meta.date,
-		// Falls back to the publish date for posts that were never edited.
-		dateModified: post.meta.updated ?? post.meta.date,
-		inLanguage: post.lang,
-		url: `${siteUrl}${blogPath}`,
-		author: { '@type': 'Organization', name: $appTitle },
-		publisher: {
-			'@type': 'Organization',
-			name: $appTitle,
-			logo: { '@type': 'ImageObject', url: `${siteUrl}/linux.webp` }
-		},
-		image: `${siteUrl}/og-image.png`
-	});
 </script>
 
 <svelte:window onclick={handleCopy} />
-
-<JsonLd data={ldData} />
 
 <ScrollProgress target={postEl} />
 

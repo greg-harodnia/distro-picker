@@ -2,7 +2,8 @@ import { error } from '@sveltejs/kit';
 import { getPost, getPostSlugs, toDetail, BLOG_INDEX_DESCRIPTION } from '$lib/blog/content';
 import { renderMarkdown } from '$lib/blog/markdown';
 import { loadTranslation, getTranslation } from '$lib/i18n/translations';
-import { getSiteTitle } from '$lib/i18n/locale';
+import { getSiteTitle, localePath } from '$lib/i18n/locale';
+import { SITE_URL } from '$lib/seo';
 
 export const prerender = true;
 
@@ -36,6 +37,31 @@ export async function load({ params }) {
 
 	const siteTitle = getSiteTitle(locale);
 	const description = file.meta.description || BLOG_INDEX_DESCRIPTION;
+	// Fallback posts are English content served under `/be`; point the schema
+	// at the English original so it matches the layout's canonical link.
+	const postPath = usingFallback
+		? `/blog/${params.slug}`
+		: localePath(`/blog/${params.slug}`, locale);
+	const jsonLd = [
+		{
+			'@type': 'BlogPosting',
+			mainEntityOfPage: `${SITE_URL}${postPath}`,
+			headline: file.meta.title,
+			description: file.meta.description,
+			datePublished: file.meta.date,
+			// Falls back to the publish date for posts that were never edited.
+			dateModified: file.meta.updated ?? file.meta.date,
+			inLanguage: file.lang,
+			url: `${SITE_URL}${postPath}`,
+			author: { '@type': 'Organization', name: siteTitle },
+			publisher: {
+				'@type': 'Organization',
+				name: siteTitle,
+				logo: { '@type': 'ImageObject', url: `${SITE_URL}/linux.webp` }
+			},
+			image: `${SITE_URL}/og-image.png`
+		}
+	];
 
 	return {
 		post: toDetail(params.slug, locale, contentHtml, usingFallback),
@@ -44,6 +70,7 @@ export async function load({ params }) {
 		seo: {
 			title: `${file.meta.title} | ${siteTitle}`,
 			description: description.length > 155 ? `${description.slice(0, 152).trim()}...` : description,
+			jsonLd,
 		},
 	};
 }

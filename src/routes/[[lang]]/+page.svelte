@@ -10,68 +10,20 @@
 	import LanguageToggle from "$lib/components/LanguageToggle.svelte";
 	import BlogLink from "$lib/components/BlogLink.svelte";
 	import MastheadTitle from "$lib/components/MastheadTitle.svelte";
-	import JsonLd from "$lib/components/JsonLd.svelte";
 	import CloseIcon from "$lib/components/icons/CloseIcon.svelte";
 	import ChevronDownIcon from "$lib/components/icons/ChevronDownIcon.svelte";
 	import { dragScroll } from "$lib/actions/dragScroll";
 	import { whenIdle } from "$lib/utils/warmup";
 
-	import { loadDistros, getLikedDistros, logoPath } from "$lib/utils";
+	import { loadDistros, getLikedDistros } from "$lib/utils";
 	import { fetchLikes } from "$lib/supabase";
 	import { catalog } from "$lib/stores/state/catalog.svelte";
 	import type { Tag } from "$lib/types";
-	import { t, locale, localePath, appTitle } from "$lib/i18n/locale";
+	import { t, appTitle } from "$lib/i18n/locale";
 	import { humanizeId } from '$lib/i18n/translations';
-	import { distros as allDistros } from "$lib/distros";
-	import { SITE_URL as siteUrl } from "$lib/seo";
 	import { TAGS, getTagGroups } from "$lib/tagGroups";
 
 	let { data }: { data: PageData } = $props();
-
-	// The page describes two things: the picker itself (`WebApplication`) and
-	// the catalogue it lists (`ItemList`). The `WebSite` site-name node is not
-	// here — it lives in `+layout.svelte` and is emitted on `/` alone, so the
-	// subdomain has exactly one site-name block (Google ignores `WebSite`
-	// markup on subdirectories like `/be` anyway).
-	let ldData = $derived({
-		"@context": "https://schema.org",
-		"@graph": [
-			{
-				"@type": "WebApplication",
-				name: $appTitle,
-				// This locale's own home page (matches `<link rel="canonical">`).
-				url: `${siteUrl}${localePath('/', $locale)}`,
-				description: $t('app.seoDescription') ?? '',
-				applicationCategory: "UtilitiesApplication",
-				operatingSystem: "Any",
-				browserRequirements: "Requires JavaScript",
-				isAccessibleForFree: true,
-				inLanguage: $locale,
-				featureList: [
-					"Find and pick the right Linux distro for your needs",
-					"Filter Linux distributions by purpose, release model, desktop environment and base",
-					"Guided quiz that recommends a distribution",
-					"Distribution pages with screenshots, specifications and project links"
-				]
-			},
-			{
-				"@type": "ItemList",
-				"numberOfItems": allDistros.length,
-				"itemListElement": allDistros.map((d, i) => ({
-					"@type": "ListItem",
-					"position": i + 1,
-					"item": {
-						"@type": "SoftwareApplication",
-						"name": d.name,
-						"url": `${siteUrl}${localePath(`/distro/${d.id}`, $locale)}`,
-						"image": `${siteUrl}${logoPath(d.logo)}`,
-						"applicationCategory": "OperatingSystem",
-						"operatingSystem": "Linux"
-					}
-				}))
-			}
-		]
-	});
 
 	let quickTestOpen = $state(false);
 	let contactModalOpen = $state(false);
@@ -243,7 +195,7 @@
 			</div>
 		</nav>
 
-		<p class="masthead-sub">{$t('app.description')}</p>
+		<h2 class="masthead-sub">{$t('app.description')}</h2>
 
 		<main>
 		<section class="filters">
@@ -368,8 +320,6 @@
 		{/await}
 	{/if}
 </div>
-
-<JsonLd data={ldData} />
 
 <style>
 	/* Width, gutters and top inset come from the shared `.page-shell` frame —
