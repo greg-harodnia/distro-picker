@@ -292,6 +292,28 @@
       ]
     },
     {
+      "id": "bluefin",
+      "name": "Bluefin",
+      "website": "https://projectbluefin.io/",
+      "tag_ids": [
+        "immutable",
+        "rolling"
+      ],
+      "logo": "/bluefin.webp",
+      "tier": "less-popular",
+      "in_development": true,
+      "desktops": [
+        "GNOME"
+      ],
+      "ease_of_use": 5.0,
+      "based_on": "GNOME OS",
+      "secure_boot": true,
+      "swap_strategy": "zswap-and-swap-file",
+      "countries_of_origin": [
+        "global"
+      ]
+    },
+    {
       "id": "kde-linux",
       "name": "KDE Linux",
       "website": "https://kde.org/linux/",

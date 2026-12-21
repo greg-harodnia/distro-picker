@@ -28,6 +28,6 @@ export interface Distro {
 	userLiked?: boolean;
 	userbase_number?: string;
 	secure_boot?: boolean;
-	swap_strategy?: 'swap-partition' | 'swap-file' | 'zram' | 'none' | 'zram-and-swap-file' | 'zram-and-swap-partition';
+	swap_strategy?: 'swap-partition' | 'swap-file' | 'zram' | 'none' | 'zram-and-swap-file' | 'zram-and-swap-partition' | 'zswap-and-swap-file';
 	countries_of_origin?: string[];
 }

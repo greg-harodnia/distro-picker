@@ -210,6 +210,10 @@
             "description": "A universal gaming Linux distro, perfect for both PCs and handhelds (it has a special edition for them). It is immutable (using OSTree) and serves as a good alternative to SteamOS, offering better desktop mode support. Bazzite recommends at least 16GB of RAM. Take a survey on the official website to find out if your hardware supports Linux gaming.",
             "userbasePostfix": "k"
         },
+        "bluefin": {
+            "description": "A modern, general-purpose distro that comes with a Control Center for managing the entire system—letting you toggle Game Mode (which runs a full Gamescope session with controller support, similar to Bazzite), switch on Developer Mode, clean up storage, enable local AI models, and more. You can install regular apps through the Bazaar and CLI tools with Homebrew.",
+            "userbasePostfix": "k"
+        },
         "nobara": {
             "description": "A cozy gaming distro perfect for both gaming and everyday personal use. Developed by the creator of Proton-GE—a utility at the heart of Linux gaming—it features both PC and handheld editions. It gives you the full power of Fedora with gaming software preinstalled. It comes with its own App Center for system updates and Bazaar for other applications. Its standard ISO images cover both AMD/Intel and Nvidia installations.",
             "userbasePostfix": "k"
@@ -264,7 +268,8 @@
                 "zram": "zRAM",
                 "none": "None",
                 "zram-and-swap-file": "zRAM + Swap File",
-                "zram-and-swap-partition": "zRAM + Swap Partition"
+                "zram-and-swap-partition": "zRAM + Swap Partition",
+                "zswap-and-swap-file": "zswap + Swap file"
             },
             "visitWebsite": "Visit Website",
             "tryOnDistroSea": "Try on DistroSea",
