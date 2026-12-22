@@ -165,7 +165,7 @@
             "userbasePostfix": "k"
         },
         "popos": {
-            "description": "Built by System76, featuring the innovative COSMIC desktop environment (macOS-like) with tiling window support. It focuses on usability and is good for creative work and productivity. It also has a version with the Nvidia drivers preinstalled.",
+            "description": "Built by System76, it features the innovative COSMIC desktop environment with tiling window support, a frosted glass effect, and ready-made styles called \"Constellations.\" The distro focuses on usability and is great for creative work, programming and productivity. It also provides a dedicated Nvidia ISO.",
             "userbasePostfix": "k"
         },
         "aurora": {
