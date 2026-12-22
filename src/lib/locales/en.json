@@ -211,7 +211,7 @@
             "userbasePostfix": "k"
         },
         "bluefin": {
-            "description": "A modern, general-purpose distro that comes with a Control Center for managing the entire system—letting you toggle Game Mode (which runs a full Gamescope session with controller support, similar to Bazzite), switch on Developer Mode, clean up storage, enable local AI models, and more. You can install regular apps through the Bazaar and CLI tools with Homebrew.",
+            "description": "A modern, general-purpose, and low-maintenance distro that comes with a Control Center for managing the entire system. It lets you toggle Game Mode (which runs a full Gamescope session with controller support, similar to Bazzite), switch on Developer Mode, clean up storage, enable local AI models, and more. You can install regular apps through the Bazaar and CLI tools with Homebrew.",
             "userbasePostfix": "k"
         },
         "nobara": {
