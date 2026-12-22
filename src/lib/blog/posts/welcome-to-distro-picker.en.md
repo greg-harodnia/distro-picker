@@ -71,7 +71,8 @@ P.S. The broad availability of choice isn't a problem. If one day 500 new Window
 ### Handy utilities
 
 - **Ventoy** for creating a bootable USB drive with multiple Linux distributions.
-- **LocalSend** for fast sharing data over local networks.
+- **LocalSend**, **Warpinator**, **KDE Connect**, **PairDrop (web)** for fast sharing data over local networks.
+- **AlterSend** for sharing data over internet.
 - **[Distrosea](https://distrosea.com/)** for testing various Linux distributions online.
 
 ## Linux computer manufacturers
