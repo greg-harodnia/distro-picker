@@ -17,7 +17,7 @@ export const QUIZ_RESULTS = {
 	/** Just a regular user → standard user-friendly distro */
 	'0.1': ['mint', 'kubuntu'],
 	/** Just a regular user → faster updates, small challenge */
-	'0.2': ['fedora'],
+	'0.2': ['fedora', 'openSUSE'],
 	/** Preconfigured for gaming → don't care about editing system files */
 	'1.0': ['bazzite', 'steamos'],
 	/** Preconfigured for gaming → yes, want to edit system files */
