@@ -327,7 +327,7 @@
                     },
                     {
                         "text": "I want to develop on it",
-                        "result": "Fedora is your ideal choice. It's both stable and offers up-to-date software. Plus, you can choose from various desktop environments to suit your preferences. Kubuntu is another solid choice that may work better in some cases depending on your needs. That said, other distros like Linux Mint or Pop!_OS are also viable options."
+                        "result": "Fedora is your ideal \"mature\" choice. It is stable and offers up-to-date software, plus you can choose from various desktop environments to suit your preferences. Kubuntu is another solid, simpler choice that may work better depending on your needs (especially, if you require Snap packages). Pop!_OS is a third option that may appeal to those wanting a polished desktop environment (even though Fedora also offers a COSMIC spin). Finally, Linux Mint is always a reliable, neutral choice—especially for older computers or students due to its simplicity."
                     },
                     {
                         "text": "I'm a tech enthusiast and want to have full control over my system",
