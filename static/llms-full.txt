@@ -50,7 +50,7 @@ Key facts:
 
 URL: https://distro-picker.vercel.app/distro/popos
 
-Built by System76, featuring the innovative COSMIC desktop environment (macOS-like) with tiling window support. It focuses on usability and is good for creative work and productivity. It also has a version with the Nvidia drivers preinstalled.
+Built by System76, it features the innovative COSMIC desktop environment with tiling window support, a frosted glass effect, and ready-made styles called "Constellations." The distro focuses on usability and is great for creative work, programming and productivity. It also provides a dedicated Nvidia ISO.
 
 Key facts:
 - Based on: Ubuntu
@@ -168,7 +168,7 @@ Key facts:
 
 URL: https://distro-picker.vercel.app/distro/ultramarine
 
-An out-of-the-box version of Fedora. It features extra repositories, preinstalled multimedia codecs, and other components — essentially everything most users would manually set up post-installation. The additional Terra repository with its cutting-edge software makes it a truly semi-rolling distro. Ultramarine to Fedora is what Ubuntu is to Debian. Its developers also provide a conversion script allowing you to migrate from Fedora to Ultramarine Linux. A good choice for gaming. To make games work with Nvidia, you need to install the following packages: akmod-nvidia xorg-x11-drv-nvidia-cuda. To explicitly run a game with Nvidia (though it's usually picked automatically) instead of the integrated card, use the command "switcherooctl launch <game path>".
+An out-of-the-box version of Fedora. It features extra repositories, preinstalled multimedia codecs, and other components — essentially everything most users would manually set up post-installation. The additional Terra repository with its cutting-edge software makes it a truly semi-rolling distro. Ultramarine to Fedora is what Ubuntu is to Debian. Its developers also provide a conversion script allowing you to migrate from Fedora to Ultramarine Linux. A good choice for gaming. To make games work with Nvidia, you need to install the following packages: akmod-nvidia xorg-x11-drv-nvidia-cuda. To explicitly run a game with Nvidia (though it's usually picked automatically) instead of the integrated card, use the command "switcherooctl launch <game path>". Ultramarine Linux also supports input methods for East Asian languages by default.
 
 Key facts:
 - Based on: Fedora
@@ -258,7 +258,7 @@ Key facts:
 
 URL: https://distro-picker.vercel.app/distro/nobara
 
-A gaming distro with a mutable core system, giving you full control. It was developed by the creator of Proton-GE, a utility at the heart of Linux gaming, and features both PC and handheld versions. It gives you the full power of Fedora, but comes with graphics drivers and gaming software preinstalled on top of that. It may have some update friction if it is updated rarely. Its standard .iso images cover both standard and Nvidia installations.
+A cozy gaming distro perfect for both gaming and everyday personal use. Developed by the creator of Proton-GE—a utility at the heart of Linux gaming—it features both PC and handheld editions. It gives you the full power of Fedora with gaming software preinstalled. It comes with its own App Center for system updates and Bazaar for other applications. Its standard ISO images cover both AMD/Intel and Nvidia installations.
 
 Key facts:
 - Based on: Fedora

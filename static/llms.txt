@@ -21,7 +21,6 @@ Key features:
 - Interactive quiz that recommends a distribution (e.g. "Windows-like layout" → Linux Mint, Kubuntu, or Zorin OS)
 - Browse and filter distributions by tags (gaming-ready, lightweight, point release, rolling, immutable)
 - Detailed info per distribution: desktop environments, based-on, beginner-friendliness score (/5), userbase size, Secure Boot support, swap strategy
-- Like cards work across 21 distributions covering beginners, gamers, developers, and power users
 - Dark and light theme, multilingual UI (English, Belarusian)
 
 ## Distributions

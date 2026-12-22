@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "build": "bun --bun vite build",
-    "prebuild": "bun scripts/gen-sitemap.ts && bun scripts/gen-likes.ts",
+    "prebuild": "bun scripts/gen-sitemap.ts && bun scripts/gen-likes.ts && bun scripts/gen-llms.ts",
     "dev": "bun --bun vite dev",
     "preview": "bun --bun vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
@@ -13,6 +13,7 @@
   "devDependencies": {
     "@sveltejs/kit": "^2.50.2",
     "@types/bun": "latest",
+    "@types/node": "^26.6.12",
     "svelte": "^5.50.1",
     "svelte-check": "^4.7.7",
     "typescript": "^5.9.3",
