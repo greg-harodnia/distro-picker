@@ -76,6 +76,31 @@
       ]
     },
     {
+      "id": "bazzite",
+      "name": "Bazzite",
+      "website": "https://bazzite.gg/",
+      "tag_ids": [
+        "gaming-ready",
+        "immutable",
+        "point-release",
+        "rolling"
+      ],
+      "logo": "/bazzite.svg",
+      "tier": "other",
+      "desktops": [
+        "KDE Plasma",
+        "GNOME"
+      ],
+      "ease_of_use": 5.0,
+      "based_on": "Fedora Atomic",
+      "userbase_number": "~100",
+      "secure_boot": true,
+      "swap_strategy": "zram",
+      "countries_of_origin": [
+        "global"
+      ]
+    },
+    {
       "id": "cachyos",
       "name": "CachyOS",
       "website": "https://cachyos.org/",
@@ -292,50 +317,6 @@
       ]
     },
     {
-      "id": "bluefin",
-      "name": "Bluefin",
-      "website": "https://projectbluefin.io/",
-      "tag_ids": [
-        "immutable",
-        "rolling"
-      ],
-      "logo": "/bluefin.webp",
-      "tier": "less-popular",
-      "in_development": true,
-      "desktops": [
-        "GNOME"
-      ],
-      "ease_of_use": 5.0,
-      "based_on": "GNOME OS",
-      "secure_boot": true,
-      "swap_strategy": "zswap-and-swap-file",
-      "countries_of_origin": [
-        "global"
-      ]
-    },
-    {
-      "id": "kde-linux",
-      "name": "KDE Linux",
-      "website": "https://kde.org/linux/",
-      "tag_ids": [
-        "immutable",
-        "rolling"
-      ],
-      "logo": "/kde.webp",
-      "tier": "less-popular",
-      "in_development": true,
-      "desktops": [
-        "KDE Plasma"
-      ],
-      "ease_of_use": 5.0,
-      "based_on": "independent",
-      "secure_boot": true,
-      "swap_strategy": "zram-and-swap-file",
-      "countries_of_origin": [
-        "global"
-      ]
-    },
-    {
       "id": "kalpa",
       "name": "Kalpa",
       "website": "https://kalpadesktop.org/",
@@ -381,6 +362,51 @@
       "swap_strategy": "swap-partition",
       "countries_of_origin": [
         "germany"
+      ]
+    },
+    {
+      "id": "bluefin",
+      "name": "Bluefin",
+      "website": "https://projectbluefin.io/",
+      "tag_ids": [
+        "immutable",
+        "rolling"
+      ],
+      "logo": "/bluefin.webp",
+      "tier": "best",
+      "in_development": true,
+      "desktops": [
+        "GNOME"
+      ],
+      "ease_of_use": 5.0,
+      "based_on": "GNOME OS",
+      "userbase_number": "~5",
+      "secure_boot": true,
+      "swap_strategy": "zswap-and-swap-file",
+      "countries_of_origin": [
+        "global"
+      ]
+    },
+    {
+      "id": "kde-linux",
+      "name": "KDE Linux",
+      "website": "https://kde.org/linux/",
+      "tag_ids": [
+        "immutable",
+        "rolling"
+      ],
+      "logo": "/kde.webp",
+      "tier": "less-popular",
+      "in_development": true,
+      "desktops": [
+        "KDE Plasma"
+      ],
+      "ease_of_use": 5.0,
+      "based_on": "independent",
+      "secure_boot": true,
+      "swap_strategy": "zram-and-swap-file",
+      "countries_of_origin": [
+        "global"
       ]
     },
     {
@@ -456,31 +482,6 @@
       ]
     },
     {
-      "id": "bazzite",
-      "name": "Bazzite",
-      "website": "https://bazzite.gg/",
-      "tag_ids": [
-        "gaming-ready",
-        "immutable",
-        "point-release",
-        "rolling"
-      ],
-      "logo": "/bazzite.svg",
-      "tier": "best",
-      "desktops": [
-        "KDE Plasma",
-        "GNOME"
-      ],
-      "ease_of_use": 5.0,
-      "based_on": "Fedora Atomic",
-      "userbase_number": "~100",
-      "secure_boot": true,
-      "swap_strategy": "zram",
-      "countries_of_origin": [
-        "global"
-      ]
-    },
-    {
       "id": "lubuntu",
       "name": "Lubuntu",
       "website": "https://lubuntu.me/",
@@ -512,7 +513,7 @@
         "point-release"
       ],
       "logo": "/antiX.webp",
-      "tier": "other",
+      "tier": "less-popular",
       "desktops": [
         "Fluxbox",
         "IceWM",
