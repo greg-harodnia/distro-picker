@@ -167,7 +167,7 @@
       ],
       "ease_of_use": 5.0,
       "based_on": "Ubuntu",
-      "userbase_number": "~0.5-1",
+      "userbase_number": "~1",
       "secure_boot": true,
       "swap_strategy": "swap-file",
       "countries_of_origin": [
@@ -188,7 +188,7 @@
       ],
       "ease_of_use": 5.0,
       "based_on": "Ubuntu",
-      "userbase_number": "~300-500",
+      "userbase_number": "~500",
       "secure_boot": false,
       "swap_strategy": "zram-and-swap-partition",
       "countries_of_origin": [
@@ -319,7 +319,6 @@
       "website": "https://kde.org/linux/",
       "tag_ids": [
         "immutable",
-        "point-release",
         "rolling"
       ],
       "logo": "/kde.webp",
