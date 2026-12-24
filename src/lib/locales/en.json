@@ -153,7 +153,7 @@
             "userbasePostfix": " million"
         },
         "zorin": {
-            "description": "A polished distro focused on visual appeal and ease of use, featuring the GNOME desktop environment with 3D animations and various out-of-the-box layouts. Good even for people that have no idea what Linux is. For example, it can suggest open-source alternatives if a user tries to install an .exe file. It does not offer the most up-to-date software in its repositories.",
+            "description": "An elegant distro focused on visual appeal and ease of use, featuring the GNOME desktop environment with the availability of 3D animations and various out-of-the-box layouts. Good even for people that have no idea what Linux is. For example, it can suggest open-source alternatives if a user tries to install an .exe file. It does not offer the most up-to-date software in its repositories.",
             "userbasePostfix": " million"
         },
         "kubuntu": {
@@ -327,7 +327,7 @@
                     },
                     {
                         "text": "I want to develop on it",
-                        "result": "Fedora is your ideal \"mature\" choice. It is stable and offers up-to-date software, plus you can choose from various desktop environments to suit your preferences. Kubuntu is another solid, simpler choice that may work better depending on your needs (especially, if you require Snap packages). Pop!_OS is a third option that may appeal to those wanting a polished desktop environment (even though Fedora also offers a COSMIC spin). Finally, Linux Mint is always a reliable, neutral choice—especially for older computers or students due to its simplicity."
+                        "result": "Fedora is your ideal \"mature\" choice. It is stable and offers up-to-date software, plus you can choose from various desktop environments to suit your preferences. Kubuntu is another solid, simpler choice that may work better depending on your needs (especially, if you require Snap packages). Pop!_OS is a third option that may appeal to those wanting a fancy-looking desktop environment (even though Fedora also offers a COSMIC spin). Finally, Linux Mint is always a reliable, neutral choice—especially for older computers or students due to its simplicity."
                     },
                     {
                         "text": "I'm a tech enthusiast and want to have full control over my system",
