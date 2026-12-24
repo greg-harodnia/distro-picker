@@ -372,7 +372,7 @@
         "immutable",
         "rolling"
       ],
-      "logo": "/bluefin.webp",
+      "logo": "/bluefin.svg",
       "tier": "best",
       "in_development": true,
       "desktops": [
