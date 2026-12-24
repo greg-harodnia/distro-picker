@@ -149,7 +149,7 @@
     },
     "distros": {
         "mint": {
-            "description": "Been here for quite a while. Community-driven, stable and familiar. The main edition features the Cinnamon desktop environment which may look old-style to some. However, it's extremely polished and intuitive, and it strives to have GUI apps for everything to eliminate the need for using the terminal, like, for example, Driver Manager. A general-purpose distro, can be used for gaming too (like most distros), but it doesn't come with special tools pre-installed and doesn't offer the most up-to-date software. It works well even on 10–15-year-old computers. For older computers (for instance, those with only 2–4 GB of RAM), the Xfce edition of Linux Mint is recommended. Consider also enabling zSwap to improve performance basically for free.",
+            "description": "Been here for quite a while. Community-driven, stable and familiar. The main edition features the Cinnamon desktop environment which may look old-style to some. However, it's extremely polished and intuitive, and it strives to have GUI apps for everything to eliminate the need for using the terminal, like, for example, System Administration and Driver Manager. A general-purpose distro, can be used for gaming too (like most distros), but it doesn't come with special tools pre-installed and doesn't offer the most up-to-date software. It works well even on 10–15-year-old computers. For older computers (for instance, those with only 2–4 GB of RAM), the Xfce edition of Linux Mint is recommended. Consider also enabling zSwap to improve performance basically for free.",
             "userbasePostfix": " million"
         },
         "zorin": {
@@ -165,7 +165,7 @@
             "userbasePostfix": "k"
         },
         "popos": {
-            "description": "Built by System76, it features the innovative COSMIC desktop environment with tiling window support, a frosted glass effect, and ready-made styles called \"Constellations.\" The distro focuses on usability and is great for creative work, programming and productivity. It also provides a dedicated Nvidia ISO.",
+            "description": "Built by System76, it features the innovative COSMIC desktop environment with tiling window support, a frosted glass effect, and ready-made styles called \"Constellations.\" The distro focuses on usability and is great for creative work, programming and productivity. Pop!_OS also provides a dedicated Nvidia ISO and faster kernel updates than Ubuntu.",
             "userbasePostfix": "k"
         },
         "aurora": {
@@ -207,7 +207,7 @@
             "userbasePostfix": " million"
         },
         "bazzite": {
-            "description": "A universal gaming Linux distro, perfect for both PCs and handhelds (it has a special edition for them). It is immutable (using OSTree) and serves as a good alternative to SteamOS, offering better desktop mode support. Bazzite recommends at least 16GB of RAM. Take a survey on the official website to find out if your hardware supports Linux gaming.",
+            "description": "A universal gaming Linux distro, perfect for both PCs and handhelds (it has a special edition for them). It has better desktop mode support than SteamOS and can serve as a regular workstation too. It is recommended to have at least 16GB of RAM. Take a survey on the official Bazzite's website to find out if your hardware supports Linux gaming.",
             "userbasePostfix": "k"
         },
         "bluefin": {
