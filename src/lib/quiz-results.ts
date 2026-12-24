@@ -15,7 +15,7 @@ export const QUIZ_RESULTS = {
 	/** Just a regular user → easiest, Windows-refugee-friendly experience */
 	'0.0': ['zorin'],
 	/** Just a regular user → standard user-friendly distro */
-	'0.1': ['mint', 'kubuntu'],
+	'0.1': ['mint', 'kubuntu', 'popos'],
 	/** Just a regular user → faster updates, small challenge */
 	'0.2': ['fedora', 'openSUSE'],
 	/** Preconfigured for gaming → don't care about editing system files */
