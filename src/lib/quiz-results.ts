@@ -23,9 +23,9 @@ export const QUIZ_RESULTS = {
 	/** Preconfigured for gaming → yes, want to edit system files */
 	'1.1': ['nobara', 'pikaos', 'cachyos'],
 	/** I want to develop on it */
-	'2': ['fedora', 'kubuntu', 'popos'],
+	'2': ['fedora', 'openSUSE', 'kubuntu', 'popos'],
 	/** Tech enthusiast, full control */
-	'3': ['endeavouros', 'omarchy', 'cachyos', 'openSUSE'],
+	'3': ['endeavouros', 'cachyos', 'openSUSE'],
 	/** Recover an old PC → sluggish, but not extremely old */
 	'4.0': ['mint'],
 	/** Recover an old PC → produced more than 15 years ago */

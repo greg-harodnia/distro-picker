@@ -327,11 +327,11 @@
                     },
                     {
                         "text": "I want to develop on it",
-                        "result": "Fedora is your ideal \"mature\" choice. It is stable and offers up-to-date software, plus you can choose from various desktop environments to suit your preferences. Kubuntu is another solid, simpler choice that may work better depending on your needs (especially, if you require Snap packages). Pop!_OS is a third option that may appeal to those wanting a fancy-looking desktop environment (even though Fedora also offers a COSMIC spin). Finally, Linux Mint is always a reliable, neutral choice—especially for older computers or students due to its simplicity."
+                        "result": "Fedora is your ideal \"mature\" choice. It is stable and offers relatively up-to-date software. Tumbleweed is another \"mature\" choice with even more frequent updates. You can choose from various desktop environments to suit your preferences in both of them. Kubuntu is another solid, simpler choice that may work better depending on your needs (especially, if you require Snap packages). Pop!_OS may appeal to those wanting a fancy-looking desktop environment (even though Fedora also offers a COSMIC spin)."
                     },
                     {
                         "text": "I'm a tech enthusiast and want to have full control over my system",
-                        "result": "Sounds like CachyOS or Omarchy was made for you (choose first if you care about performance and second if you care more about productivity). Or, if you want something even closer to barebones Arch, EndeavourOS is worth checking out. openSUSE Tumbleweed is a great choice if you want your system to not only be powerful, but also reliable."
+                        "result": "Sounds like CachyOS was made for you. Or, if you want something even closer to barebones Arch, EndeavourOS is worth checking out. Tumbleweed is a great choice if you want your system to not only be powerful, but also reliable."
                     },
                     {
                         "text": "I want to recover my old PC with it",
