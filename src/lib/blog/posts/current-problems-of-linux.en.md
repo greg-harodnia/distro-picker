@@ -53,10 +53,12 @@ Immutable distributions — Fedora Silverblue and Kinoite, Bazzite, Aurora, open
 The catch is that you can't just install a normal package on them. The usual `sudo apt install` or `sudo dnf install` no longer applies, so the options become:
 
 - **Flatpak** — GUI apps only, and sandboxed with all the permission problems above.
-- **rpm-ostree layering** — adds a package on top of the image, but requires a reboot, is meant as a last resort, and can create conflicts on future updates.
+- **rpm-ostree layering** — adds a package on top of the image, but requires a reboot, is meant as a last resort, and can create conflicts on future updates. Also it is not available in all immutable distributions.
 - **Distrobox or Toolbox** — a container that shares your home folder, where you create and enter a small "distro inside your distro" and install packages in there.
 
 That last one is the common answer for anything that isn't a Flatpak app, and for a casual user it is a dead end. It means opening a terminal, creating the container, entering it, and installing software inside a second operating system that isn't really part of the host. The apps live in a separate world, aren't sandboxed, and may not even show up in your normal application menu unless you export them. None of this is how a home user expects to install a program.
+
+The best solution is using Flatpaks for GUI apps and Homebrew for CLI ones.
 
 ## The bottom line
 
