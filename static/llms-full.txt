@@ -65,7 +65,7 @@ Key facts:
 
 URL: https://distro-picker.vercel.app/distro/kubuntu
 
-A well-established and trusted distro, based on Ubuntu (corporate standard) with the KDE Plasma desktop environment (the most feature-rich). It is backed by a huge corporation, Canonical, and has a lot of documentation available. It is good for development and everything else. It uses Snap packages, so if you want to access more apps, feel free to install the Flatpak backend in Discover settings (you will also need to add the Flathub repository). Or you can choose an alternative storefront for Flatpaks like Bazaar. The best alternative to Kubuntu is TUXEDO OS.
+A well-established and trusted distro, based on Ubuntu (corporate standard) with the KDE Plasma desktop environment (the most feature-rich). It is backed by a huge corporation, Canonical, and has a lot of documentation available. It is good for development and everything else. It uses Snap packages, so if you want to access more apps, feel free to install the Flatpak backend in Discover settings (you will also need to add the Flathub repository). Or you can choose an alternative storefront for Flatpaks like Bazaar.
 
 Key facts:
 - Based on: Ubuntu
@@ -153,7 +153,7 @@ Key facts:
 
 URL: https://distro-picker.vercel.app/distro/fedora
 
-The golden mean for a Linux distribution, it is general-purpose and good for developers, gamers, and casual users. It comes in many editions/spins, including one with the KDE Plasma desktop environment. It frequently updates apps and system components during its release cycle, keeping the software up-to-date while still remaining a point-release distribution. Fedora is a fully open-source project, so it doesn't come with Nvidia drivers or other proprietary software preinstalled, but it all can be done manually after the installation. The best alternative to it is Ultramarine Linux.
+The golden mean for a Linux distribution, it is general-purpose and good for developers, gamers, and casual users. It comes in many editions/spins, including one with the KDE Plasma desktop environment. It frequently updates apps and system components during its release cycle, keeping the software up-to-date while still remaining a point-release distribution. Fedora is a fully open-source project, so it doesn't come with Nvidia drivers or other proprietary software preinstalled, but it all can be done manually after the installation.
 
 Key facts:
 - Based on: independent
@@ -258,7 +258,7 @@ Key facts:
 
 URL: https://distro-picker.vercel.app/distro/nobara
 
-A cozy gaming distro perfect for both gaming and everyday personal use. Developed by the creator of Proton-GE—a utility at the heart of Linux gaming—it features both PC and handheld editions. It gives you the full power of Fedora with gaming software preinstalled. It comes with its own App Center for system updates and Bazaar for other applications. Its standard ISO images cover both AMD/Intel and Nvidia installations. The best alternative to Nobara is Ludora (it is more focused on stability than Nobara).
+A cozy gaming distro perfect for both gaming and everyday personal use. Developed by the creator of Proton-GE—a utility at the heart of Linux gaming—it features both PC and handheld editions. It gives you the full power of Fedora with gaming software preinstalled. It comes with its own App Center for system updates and Bazaar for other applications. Its standard ISO images cover both AMD/Intel and Nvidia installations. The closest alternative to Nobara is Ludora (it is more focused on stability than Nobara).
 
 Key facts:
 - Based on: Fedora
