@@ -39,6 +39,12 @@ If Linux were preinstalled on all computers by manufacturers (except for the one
 
 P.S. The broad availability of choice isn't a problem. If one day 500 new Windows variants are introduced and you don't know about them, nothing will change for you; you will still use the same variant. If you know about the new choices, nothing changes either. If you were happy with the old option, there is no need to switch to another. The psychological burden of choice and the desire to "use the best" (ADHD-like behaviour) are separate issues that depend entirely on a person's mindset; they aren't Linux issues. Most Linux distros share the same components, so they are more like variants of the same operating system with different default options. If the number of Linux distros were artificially reduced, the dominant distribution would become trash (like Ubuntu, but much worse). The ability to choose a distro allows Linux to circumvent corporate greed and bureaucracy and avoid practices such as age verification. It also shows which direction users prefer development to take. If one distro suddenly became much better than all the other options for the majority of users, they would naturally switch to it; this should not be controlled manually. But people would then base their own distros on it, so the number of distros would not decrease. The existence of all these distros—the fact that people choose to use them—is proof of their necessity in and of itself.
 
+Myth 1: Linux is hard. 
+Truth: Popular Linux distros like Mint are not harder than Windows. In fact, they are easier (assuming you have never used Windows before). The perceived complexity usually comes from expecting Linux to work the exact same way as Windows, rather than from Linux itself. If you had only ever used Linux and switched to Windows, Windows would seem harder for the exact same reason.
+
+Myth 2: Some distros are much more performant than others, and gaming distros offer better in-game performance than non-gaming ones. 
+Truth: Most Linux distros share similar performance, and the differences are negligible—usually around 1–3%.
+
 ## Software that I recommend
 
 - **Browsers**: Brave Origin (privacy and ad blocking), Helium (performance and minimalism), Zen (unique design and vertical tabs), Floorp (high customizability).

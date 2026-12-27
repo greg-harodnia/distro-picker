@@ -440,6 +440,8 @@
 		color: var(--color-text-secondary);
 		font-size: var(--text-base);
 		line-height: var(--line-height-relaxed);
+		/* Locale strings use blank lines to separate paragraphs. */
+		white-space: pre-line;
 	}
 
 	.about__text:last-child {
