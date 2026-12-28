@@ -466,13 +466,10 @@
       "logo": "/pikaos.svg",
       "tier": "other",
       "desktops": [
-        "GNOME",
-        "KDE Plasma",
-        "COSMIC",
-        "Niri",
-        "Hyprland"
+        "Zoolander + Otter Shell",
+        "KDE Plasma"
       ],
-      "ease_of_use": 4.7,
+      "ease_of_use": 4.8,
       "based_on": "Debian Unstable",
       "userbase_number": "~10",
       "secure_boot": false,

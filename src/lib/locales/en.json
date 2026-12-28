@@ -219,7 +219,7 @@
             "userbasePostfix": "k"
         },
         "pikaos": {
-            "description": "A mutable gaming distribution. Similar to Nobara and CachyOS, but based on Debian (unstable branch with newer software). It offers you the option to install a gaming meta-package after the OS installation, meaning you can keep it bloat-free and configure it yourself. The GNOME edition features a layout switcher, just like Zorin OS. It also has pre-made Nvidia .iso images, so that you don't have to install Nvidia drivers after system installation.",
+            "description": "A gaming distribution based on Debian Sid and similar to Nobara and CachyOS. It offers 2 options: Minimal (an image with a text-based installer where you can choose exactly what to install) and Full (an image with preinstalled software and a graphical installer). Both work with AMD/Intel and Nvidia (the installer automatically picks the required driver). There are 2 main editions: Zoolander with Otter Shell (a custom desktop environment) and KDE Plasma; other desktop environments can be installed after the system installation. PikaOS offers many custom solutions, such as PikaOS recovery, Otter Packages (an app store), Owler (a game launcher), falcond (a service that applies the appropriate power and performance mode when launching games and apps), Pikman (a package manager), and much more.",
             "userbasePostfix": "k"
         },
         "rakuos": {
