@@ -215,7 +215,7 @@
             "userbasePostfix": "k"
         },
         "nobara": {
-            "description": "A cozy gaming distro perfect for both gaming and everyday personal use. Developed by the creator of Proton-GE—a utility at the heart of Linux gaming—it features both PC and handheld editions. It gives you the full power of Fedora with gaming software preinstalled. It comes with its own App Center for system updates and Bazaar for other applications. Its standard ISO images cover both AMD/Intel and Nvidia installations. The closest alternative to Nobara is Ludora (it is more focused on stability than Nobara).",
+            "description": "A cozy gaming distro perfect for both gaming and everyday personal use. Developed by the creator of Proton-GE—a utility at the heart of Linux gaming—it features both PC and handheld editions. It gives you the full power of Fedora with gaming software preinstalled. It comes with its own App Center for system updates and Bazaar for other applications. Its standard ISO images cover both AMD/Intel and Nvidia installations. The closest alternative to Nobara is Ludora (it is more focused on stability than Nobara, PikaOS, and CachyOS).",
             "userbasePostfix": "k"
         },
         "pikaos": {
