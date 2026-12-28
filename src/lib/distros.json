@@ -305,7 +305,8 @@
         "KDE Plasma",
         "GNOME",
         "COSMIC",
-        "Niri"
+        "Niri",
+        "Hyprland"
       ],
       "ease_of_use": 4.5,
       "based_on": "Fedora Atomic",

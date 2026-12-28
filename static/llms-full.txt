@@ -288,7 +288,7 @@ Key facts:
 
 URL: https://distro-picker.vercel.app/distro/rakuos
 
-A hybrid-immutable, semi-rolling OS for desktops. It allows you to install native DNF packages into a mutable, overlayed /usr directory without requiring a reboot to use them. Also, it uses the custom P03 kernel and its own Rum package manager. A good choice for gaming. A separate gaming edition may be released in the future which will boot directly into a dedicated gaming mode and come with preinstalled gaming software, similar to Bazzite.
+A hybrid-immutable, semi-rolling OS for desktops. It allows you to install native DNF packages into a mutable, overlaid /usr directory without requiring a reboot to use them. It also uses the custom P03 kernel, its own Rum package manager, and the RakuOS Software Center. There is also a separate gaming edition that boots directly into Steam's Game Mode and uses the Gamescope compositor.
 
 Key facts:
 - Based on: Fedora Atomic
