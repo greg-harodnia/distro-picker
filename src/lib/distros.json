@@ -423,7 +423,7 @@
       "desktops": [
         "KDE Plasma"
       ],
-      "ease_of_use": 4.8,
+      "ease_of_use": 4.5,
       "based_on": "independent",
       "userbase_number": "~5",
       "secure_boot": false,
@@ -469,7 +469,7 @@
         "Zoolander + Otter Shell",
         "KDE Plasma"
       ],
-      "ease_of_use": 4.8,
+      "ease_of_use": 4.5,
       "based_on": "Debian Unstable",
       "userbase_number": "~10",
       "secure_boot": false,
