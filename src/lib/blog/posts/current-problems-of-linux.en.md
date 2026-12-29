@@ -60,6 +60,12 @@ That last one is the common answer for anything that isn't a Flatpak app, and fo
 
 The best solution is using Flatpaks for GUI apps and Homebrew for CLI ones.
 
+## Base + desktop environment approach
+
+Most distros are simply a desktop environment on top of a base with some additional apps added (like Kubuntu, openSUSE, Fedora, Pop!_OS, and so on). There is no polish or in-depth UX development. Yes, you can do most things either by installing an additional app or through the terminal, but this is a lack of a polished out-of-the-box UX.
+
+We've already mentioned the Flatpak permission hassle, where a user may not know exactly why a feature doesn't work in their app and isn't told that the app lacks a permission they could grant to resolve the issue. Or say you want to clean up your storage — there is no one-click solution that checks all possible places you can clean up. There is no "Security center" where you can check your security updates, firewall settings, and so on in one place. It's a good thing that some distros have a dedicated "administration panel" app like Linux Mint since version 27 — it really adds that missing link and improves UX a lot. A Linux user should not be a Linux expert. UI should speak a human language, not a software developer one. Wild OS is an example of an OS with good UX, which is why it doesn't feel like a typical Linux distro.
+
 ## The bottom line
 
 App availability is no longer the reason to avoid Linux — that problem is largely solved. What still holds Linux back for ordinary people is everything around the apps: a permission model with no runtime prompts, weaker NVIDIA support and a measurable gaming penalty, suspend and hibernation that can't be trusted, and an install story on immutable systems that sends casual users into a terminal.
