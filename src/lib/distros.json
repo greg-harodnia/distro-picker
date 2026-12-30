@@ -15,7 +15,7 @@
         "MATE",
         "Xfce"
       ],
-      "ease_of_use": 5.0,
+      "ease_of_use": 4.9,
       "based_on": "Ubuntu",
       "userbase_number": "~2-5",
       "secure_boot": true,
@@ -87,7 +87,7 @@
       "desktops": [
         "KDE Plasma"
       ],
-      "ease_of_use": 4.8,
+      "ease_of_use": 4.6,
       "based_on": "Ubuntu",
       "userbase_number": "~0.5-1",
       "secure_boot": true,
@@ -112,7 +112,7 @@
         "KDE Plasma",
         "GNOME"
       ],
-      "ease_of_use": 5.0,
+      "ease_of_use": 4.9,
       "based_on": "Fedora Atomic",
       "userbase_number": "~100",
       "secure_boot": true,
@@ -259,7 +259,7 @@
       "desktops": [
         "KDE Plasma"
       ],
-      "ease_of_use": 5.0,
+      "ease_of_use": 4.8,
       "based_on": "Debian Testing",
       "userbase_number": "~100",
       "secure_boot": false,
@@ -280,7 +280,7 @@
       "desktops": [
         "COSMIC"
       ],
-      "ease_of_use": 5.0,
+      "ease_of_use": 4.8,
       "based_on": "Ubuntu",
       "userbase_number": "~500",
       "secure_boot": false,
@@ -448,7 +448,7 @@
       "desktops": [
         "GNOME"
       ],
-      "ease_of_use": 5.0,
+      "ease_of_use": 4.9,
       "based_on": "GNOME OS",
       "userbase_number": "~5",
       "secure_boot": true,
@@ -513,7 +513,7 @@
       "desktops": [
         "LXQt"
       ],
-      "ease_of_use": 4.6,
+      "ease_of_use": 4.5,
       "based_on": "Ubuntu",
       "userbase_number": "~500",
       "secure_boot": true,
