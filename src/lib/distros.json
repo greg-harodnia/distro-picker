@@ -55,6 +55,27 @@
       ]
     },
     {
+      "id": "zorin",
+      "name": "Zorin OS",
+      "website": "https://zorinos.com/",
+      "tag_ids": [
+        "point-release"
+      ],
+      "logo": "/zorin.webp",
+      "tier": "best",
+      "desktops": [
+        "GNOME"
+      ],
+      "ease_of_use": 5.0,
+      "based_on": "Ubuntu",
+      "userbase_number": "~1",
+      "secure_boot": true,
+      "swap_strategy": "swap-file",
+      "countries_of_origin": [
+        "ireland"
+      ]
+    },
+    {
       "id": "kubuntu",
       "name": "Kubuntu",
       "website": "https://kubuntu.org/",
@@ -248,27 +269,6 @@
       ]
     },
     {
-      "id": "zorin",
-      "name": "Zorin OS",
-      "website": "https://zorinos.com/",
-      "tag_ids": [
-        "point-release"
-      ],
-      "logo": "/zorin.webp",
-      "tier": "best",
-      "desktops": [
-        "GNOME"
-      ],
-      "ease_of_use": 5.0,
-      "based_on": "Ubuntu",
-      "userbase_number": "~1",
-      "secure_boot": true,
-      "swap_strategy": "swap-file",
-      "countries_of_origin": [
-        "ireland"
-      ]
-    },
-    {
       "id": "popos",
       "name": "Pop!_OS",
       "website": "https://pop.system76.com/",
@@ -455,6 +455,27 @@
       "swap_strategy": "zswap-and-swap-file",
       "countries_of_origin": [
         "global"
+      ]
+    },
+    {
+      "id": "wildos",
+      "name": "Wild OS",
+      "website": "http://wildos.io/",
+      "tag_ids": [
+        "point-release"
+      ],
+      "logo": "/wildos.svg",
+      "tier": "less-popular",
+      "in_development": true,
+      "desktops": [
+        "KDE Plasma"
+      ],
+      "ease_of_use": 5.0,
+      "based_on": "Debian",
+      "secure_boot": true,
+      "swap_strategy": "zram-and-swap-file",
+      "countries_of_origin": [
+        "united-kingdom"
       ]
     },
     {

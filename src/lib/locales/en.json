@@ -172,6 +172,9 @@
             "description": "Aurora is a cutting-edge Linux OS built on the same foundation as Bazzite. As an immutable, point-release distribution, it delivers daily background updates that apply seamlessly upon reboot, remaining unnoticed by the user. Aurora utilizes Flatpaks managed through the Bazaar software center, offering greater stability than traditional distributions like Ubuntu without sacrificing freshness. It is the perfect option for everyday use, including gaming and software development.",
             "userbasePostfix": "k"
         },
+        "wildos": {
+            "description": "Wild OS is a fast and secure OS for former Windows users who want to leave Windows behind. Its UI resembles Windows 11, including a very thorough Settings app. For apps like Microsoft Office and Adobe products, it offers a Windows virtual machine (requires at least 8 GB of RAM); however, it also comes with a native Office suite. Wild OS can restore itself if something goes wrong thanks to built-in snapshots, and can even restore previous versions of files. You can obviously play on it, too. The OS is developed with the assistance of AI."
+        },
         "kde-linux": {
             "description": "An immutable Linux OS built by KDE. It provides the default KDE Plasma experience as its developers originally intended, effectively replacing KDE Neon. Yet to be released, here just for information, don't install it just yet."
         },
