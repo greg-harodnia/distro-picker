@@ -51,7 +51,7 @@ The app covers these Linux distributions, each with a dedicated page:
 
 ## Particulars
 
-- The app intentionally excludes some popular, enterprise, niche and very advanced distributions (Arch, Ubuntu, Debian, NixOS, Gentoo, Void, Artix, Slackware, MX Linux, Manjaro, Garuda Linux, PCLinuxOS, elementaryOS, Solus, Red Hat, AlmaLinux, Rocky Linux, Kali, Alpine) to keep the choice simple for beginners.
+- The app intentionally excludes some popular, enterprise, niche and very advanced distributions (Arch, Ubuntu, Debian, NixOS, Gentoo, Void, Artix, Slackware, MX Linux, Manjaro, Garuda Linux, OpenMandriva Lx, Mageia, elementaryOS, Solus, Red Hat, AlmaLinux, Rocky Linux, Kali, Alpine) to keep the choice simple for beginners.
 - Estimated Linux market data (mid-2026): ~100-120M computers using Linux, ~60-75M users (~25-30% Ubuntu, 10% Linux Mint, 5% Arch, 4% Debian), about 4-5% market share.
 - Recommended software: browsers (Brave, Helium, Zen, Floorp), office (OnlyOffice, LibreOffice), torrent (qBittorrent), local AI (LM Studio), Windows apps (Bottles), system backup (Timeshift).
 
