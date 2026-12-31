@@ -55,6 +55,27 @@
       ]
     },
     {
+      "id": "wildos",
+      "name": "Wild OS",
+      "website": "http://wildos.io/",
+      "tag_ids": [
+        "point-release"
+      ],
+      "logo": "/wildos.svg",
+      "tier": "best",
+      "in_development": true,
+      "desktops": [
+        "KDE Plasma"
+      ],
+      "ease_of_use": 5.0,
+      "based_on": "Debian",
+      "secure_boot": true,
+      "swap_strategy": "zram-and-swap-file",
+      "countries_of_origin": [
+        "united-kingdom"
+      ]
+    },
+    {
       "id": "zorin",
       "name": "Zorin OS",
       "website": "https://zorinos.com/",
@@ -259,7 +280,7 @@
       "desktops": [
         "KDE Plasma"
       ],
-      "ease_of_use": 4.8,
+      "ease_of_use": 4.7,
       "based_on": "Debian Testing",
       "userbase_number": "~100",
       "secure_boot": false,
@@ -443,7 +464,7 @@
         "rolling"
       ],
       "logo": "/bluefin.svg",
-      "tier": "best",
+      "tier": "less-popular",
       "in_development": true,
       "desktops": [
         "GNOME"
@@ -455,27 +476,6 @@
       "swap_strategy": "zswap-and-swap-file",
       "countries_of_origin": [
         "global"
-      ]
-    },
-    {
-      "id": "wildos",
-      "name": "Wild OS",
-      "website": "http://wildos.io/",
-      "tag_ids": [
-        "point-release"
-      ],
-      "logo": "/wildos.svg",
-      "tier": "less-popular",
-      "in_development": true,
-      "desktops": [
-        "KDE Plasma"
-      ],
-      "ease_of_use": 5.0,
-      "based_on": "Debian",
-      "secure_boot": true,
-      "swap_strategy": "zram-and-swap-file",
-      "countries_of_origin": [
-        "united-kingdom"
       ]
     },
     {
