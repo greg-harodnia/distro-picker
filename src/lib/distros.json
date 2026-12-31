@@ -492,7 +492,7 @@
       "desktops": [
         "KDE Plasma"
       ],
-      "ease_of_use": 5.0,
+      "ease_of_use": 4.7,
       "based_on": "independent",
       "secure_boot": true,
       "swap_strategy": "zram-and-swap-file",
