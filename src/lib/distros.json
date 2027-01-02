@@ -187,7 +187,7 @@
       "ease_of_use": 4.7,
       "based_on": "Fedora",
       "userbase_number": "~25",
-      "secure_boot": false,
+      "secure_boot": true,
       "swap_strategy": "zram",
       "countries_of_origin": [
         "usa"
@@ -210,7 +210,7 @@
       "ease_of_use": 4.5,
       "based_on": "Debian Unstable",
       "userbase_number": "~10",
-      "secure_boot": false,
+      "secure_boot": true,
       "swap_strategy": "zram",
       "countries_of_origin": [
         "united-kingdom"
