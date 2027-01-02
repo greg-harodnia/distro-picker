@@ -253,11 +253,9 @@
         "GNOME",
         "Xfce",
         "Cinnamon",
-        "MATE",
+        "COSMIC",
         "LXQt",
-        "LXDE",
-        "Budgie",
-        "i3"
+        "Sway"
       ],
       "ease_of_use": 3.0,
       "based_on": "Arch Linux",
